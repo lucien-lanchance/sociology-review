@@ -1,0 +1,62 @@
+[
+  {
+    "id": "critical",
+    "name": "传统理论与批判理论",
+    "en": "traditional and critical theory",
+    "definition": "批判理论追踪理论、事实和认识主体的社会形成，并使反思参与改变支配关系的实践。",
+    "example": "研究失业率时，既验证数据，也追问何种人被分类排出统计和如何改变指标。",
+    "keywords": "事实条件、反思、解放",
+    "chapter": "frankfurt",
+    "priority": "核心"
+  },
+  {
+    "id": "instrumental",
+    "name": "工具理性",
+    "en": "instrumental reason",
+    "definition": "以计算、预测和有效控制来选择手段，若扩张为唯一合理性标准，便遮蔽对目的的反思。",
+    "example": "只按单位时间完成量考核照护，照护意义和关系被排除在评估外。",
+    "keywords": "计算、效率、目的",
+    "chapter": "frankfurt",
+    "priority": "核心"
+  },
+  {
+    "id": "industry",
+    "name": "文化工业",
+    "en": "culture industry",
+    "definition": "文化生产依照工业与商品逻辑组织，使形式趋于标准化，并可借表面差异维持消费。",
+    "example": "流媒体批量生产情节结构相似、仅改换外观的节目。",
+    "keywords": "标准化、商品化、表面差异",
+    "chapter": "frankfurt",
+    "priority": "进阶"
+  },
+  {
+    "id": "one-dimensional",
+    "name": "单向度",
+    "en": "one-dimensionality",
+    "definition": "工业社会通过技术、消费和被生产的需求吸纳否定性，使其他生活方式难以被想象。",
+    "example": "工作负担的争议只被导向购买新的效率工具。",
+    "keywords": "整合、需求、否定性",
+    "chapter": "frankfurt",
+    "priority": "进阶"
+  },
+  {
+    "id": "praxis",
+    "name": "理论作为实践",
+    "en": "theory as praxis",
+    "definition": "反思理论参与形成对对象的认识，也能改变哪些社会行动可被看见和采用。",
+    "example": "调整对家务劳动的描述，使原被视为私人责任的问题进入制度讨论。",
+    "keywords": "历史、反思、可改变",
+    "chapter": "frankfurt",
+    "priority": "进阶"
+  },
+  {
+    "id": "aesthetics",
+    "name": "审美否定性",
+    "en": "aesthetic negativity",
+    "definition": "艺术形式通过打断日常表象和展现异质经验，使已经被当成自然的支配方式能够重新受到质疑。",
+    "example": "作品让速度和劳作本身变得陌生，从而暴露工作的社会条件。",
+    "keywords": "物化、形式、可能性",
+    "chapter": "frankfurt",
+    "priority": "进阶"
+  }
+]

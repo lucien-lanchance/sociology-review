@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exchange-power",
+    "name": "交换、依赖与权力",
+    "en": "exchange, dependence and power",
+    "definition": "当一方掌握另一方需要的资源而后者缺少对等回报、替代或退出机会时，持续依赖可导致权力。",
+    "example": "实验设备只能由一个小组提供，另一个小组逐渐接受附带工作要求。",
+    "keywords": "资源、依赖、选择",
+    "chapter": "blau",
+    "priority": "核心"
+  },
+  {
+    "id": "heterogeneity",
+    "name": "异质性",
+    "en": "heterogeneity",
+    "definition": "人口沿不排序的名义类别分散的程度；类别更多且比例更均匀通常意味着较高异质性。",
+    "example": "三个专业在社团里各占三分之一，比一个专业占九成更异质。",
+    "keywords": "名义、组别份额、水平",
+    "chapter": "blau",
+    "priority": "核心"
+  },
+  {
+    "id": "inequality",
+    "name": "不平等性",
+    "en": "inequality",
+    "definition": "人口沿可排序的地位或资源轴呈现的差距程度。",
+    "example": "分析同校学生可支配资源的分布差距。",
+    "keywords": "等级参数、差距、纵向",
+    "chapter": "blau",
+    "priority": "进阶"
+  },
+  {
+    "id": "intersection",
+    "name": "相交与合并",
+    "en": "intersection and consolidation",
+    "definition": "多个结构参数相交意味着成员在各轴上的归属较少重叠，合并意味着地位分类更一致地叠加。",
+    "example": "不同专业若均分散在多个校区，跨专业接触机会通常好过专业与校区完全对应。",
+    "keywords": "多维、共变、接触机会",
+    "chapter": "blau",
+    "priority": "进阶"
+  },
+  {
+    "id": "structural",
+    "name": "结构决定性公理",
+    "en": "axiom of structural determination",
+    "definition": "人口组成与分布造成的机会及限制对社会关系具有决定性解释作用。",
+    "example": "即使学生没有回避外系的偏好，课程排他也减少跨系结交。",
+    "keywords": "机会、限制、结构",
+    "chapter": "blau",
+    "priority": "进阶"
+  },
+  {
+    "id": "blau-science",
+    "name": "布劳的科学化诉求",
+    "en": "deductive and falsifiable theory",
+    "definition": "社会学理论从较抽象命题演绎可操作、可证伪的经验命题，以研究结果检验。",
+    "example": "区分提出跨组联系假设的价值理由与抽样检验实际交往比例。",
+    "keywords": "公理、演绎、证伪",
+    "chapter": "blau",
+    "priority": "进阶"
+  }
+]

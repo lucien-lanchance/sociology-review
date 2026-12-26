@@ -1,0 +1,32 @@
+[
+  {
+    "id": "duality",
+    "name": "结构二重性",
+    "en": "duality of structure",
+    "definition": "规则与资源既是反复实践的媒介，又是这些实践不断再生产的结果。",
+    "example": "使用会议程序让讨论得以开展，也不断把该程序确认为常规。",
+    "keywords": "规则、资源、媒介与结果",
+    "chapter": "giddens",
+    "priority": "核心"
+  },
+  {
+    "id": "practical",
+    "name": "实践意识",
+    "en": "practical consciousness",
+    "definition": "行动者能熟练应用、却不总能以明确语言讲出的实践知识。",
+    "example": "骑车者能避开行人却未必能即时说清身体怎么调节。",
+    "keywords": "会做、常规、默会",
+    "chapter": "giddens",
+    "priority": "核心"
+  },
+  {
+    "id": "disembedding",
+    "name": "脱域",
+    "en": "disembedding",
+    "definition": "社会关系从直接在场的局部情境中抽离，依靠象征标志或专家系统在更宽的时空重新组织。",
+    "example": "通过统一支付或专业认证与从未见过的人交换。",
+    "keywords": "时空延展、专家系统、信任",
+    "chapter": "giddens",
+    "priority": "进阶"
+  }
+]

@@ -1,0 +1,48 @@
+import courseNotes from 'virtual:course-notes'
+import topics from '../content/graph/topics.json'
+import relations from '../content/graph/relations.json'
+import comparisons from '../content/comparisons/comparisons.json'
+import exercises from '../content/questions/exercises.json'
+
+export interface Chapter {
+  id: string; order: number; title: string; author: string; date: string; school: string
+  works: string; problem: string; background: string; framework: string; critique: string; topics: number[]
+}
+export interface Concept {
+  id: string; chapter: string; name: string; en: string; definition: string
+  example: string; keywords: string; priority: string
+}
+interface Note { status: string; refs: string[]; focus: string; reflection: string }
+interface Course { sources: Record<string, string>; notes: Record<string, Note>; conceptRefs: Record<string, string[]>; exam: string; uncertain: string }
+export const course = courseNotes as Course | null
+export const chapters = Object.values(import.meta.glob<Chapter>('../content/chapters/*.json', { eager: true, import: 'default' })).sort((a,b) => a.order-b.order)
+export const concepts = Object.values(import.meta.glob<Concept[]>('../content/concepts/*.json', { eager: true, import: 'default' })).flat()
+export const chapterById = Object.fromEntries(chapters.map(chapter => [chapter.id, chapter]))
+export const conceptById = Object.fromEntries(concepts.map(concept => [concept.id, concept]))
+export const conceptsFor = (id: string) => concepts.filter(concept => concept.chapter === id)
+export const relationsFor = (id: string) => relations.filter(edge => edge.from === id || edge.to === id)
+export const conceptPeers = (concept: Concept) => conceptsFor(concept.chapter).filter(item => item.id !== concept.id)
+export { topics, relations, comparisons }
+
+export const kinds = ['名词解释', '简答题', '综合论述题', '材料分析题']
+export interface Question {
+  id: string; kind: string; prompt: string; answer: string; logic: string; concepts: string[]
+}
+export const questions: Question[] = [
+  ...exercises,
+  ...chapters.map(chapter => ({
+    id: 'short-' + chapter.id, kind: kinds[1], prompt: chapter.problem,
+    answer: chapter.framework, logic: '先界定解释对象，再给出机制与相关概念，最后说明边界。' + chapter.critique,
+    concepts: conceptsFor(chapter.id).slice(0, 3).map(concept => concept.id),
+  })),
+  ...comparisons.map(item => ({
+    id: 'essay-' + item.id, kind: kinds[2], prompt: '从不同理论角度讨论：' + item.problem,
+    answer: [item.left, item.right, item.example, item.evaluation].join('\n'), logic: item.answer,
+    concepts: item.chapters.flatMap(id => conceptsFor(id).slice(0, 2).map(concept => concept.id)),
+  })),
+  ...concepts.map(concept => ({
+    id: 'define-' + concept.id, kind: kinds[0], prompt: '解释「' + concept.name + '」。',
+    answer: concept.definition + '\n例：' + concept.example, logic: '先给出学派或理论背景，再用关键词展开定义。' + concept.keywords + '。',
+    concepts: [concept.id],
+  })),
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "trajectory",
+    "name": "阶级轨迹",
+    "en": "class trajectory",
+    "definition": "社会位置与资本随时间的变化路径，用于解释相近当下位置背后不同的经验和倾向。",
+    "example": "两位同在高校学习的人，对家人期望与校内规则的经验可能不同。",
+    "keywords": "出身、迁移、资本",
+    "chapter": "eribon",
+    "priority": "核心"
+  },
+  {
+    "id": "shame",
+    "name": "阶级羞耻",
+    "en": "class shame",
+    "definition": "将社会上受到贬抑的家庭出身、语言、习性体验为自身羞耻的情感后果。",
+    "example": "进入精英教育的人避免在同学面前谈家人的职业。",
+    "keywords": "出身、评价、情感",
+    "chapter": "eribon",
+    "priority": "核心"
+  },
+  {
+    "id": "socioanalysis",
+    "name": "社会自我分析",
+    "en": "socioanalysis",
+    "definition": "将自我经历放回阶层位置、制度机会和社会关系中解释的反思活动。",
+    "example": "将离家经历与教育、工作迁移及性身份经历并置阅读。",
+    "keywords": "自我叙事、制度、关系",
+    "chapter": "eribon",
+    "priority": "进阶"
+  }
+]

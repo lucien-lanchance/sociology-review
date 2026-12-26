@@ -1,0 +1,62 @@
+[
+  {
+    "id": "singularity",
+    "name": "独异性",
+    "en": "singularity",
+    "definition": "主体、客体、时间、地点或集体在实践中被赋予不可替代的文化价值。",
+    "example": "地方咖啡馆被作为唯一体验展示和评价，普通饮品功能仍然存在。",
+    "keywords": "独特性、赋值、社会评价",
+    "chapter": "reckwitz",
+    "priority": "核心"
+  },
+  {
+    "id": "universal",
+    "name": "普适化逻辑",
+    "en": "logic of the general",
+    "definition": "以标准化、形式化和可替代性组织社会事物和行动的方式。",
+    "example": "连锁服务按统一流程履行最低功能要求。",
+    "keywords": "标准、程式、可替代",
+    "chapter": "reckwitz",
+    "priority": "核心"
+  },
+  {
+    "id": "culturalization",
+    "name": "文化化与价值赋予",
+    "en": "culturalization and valorization",
+    "definition": "事物因情感、审美、伦理等意义被选择和评价，其价值由实践赋予而非由物自带。",
+    "example": "同一片街区经改造、传播与打卡成为有文化价值的地点。",
+    "keywords": "价值、情感、可见",
+    "chapter": "reckwitz",
+    "priority": "进阶"
+  },
+  {
+    "id": "hyper",
+    "name": "超文化与文化本质主义",
+    "en": "hyperculture and cultural essentialism",
+    "definition": "前者从全球资源组合自我表达，后者将集体认同凝固为具有边界的本质。",
+    "example": "跨地域混搭饮食文化与以血统界定谁有资格参与地方仪式。",
+    "keywords": "开放组合、集体认同、边界",
+    "chapter": "reckwitz",
+    "priority": "进阶"
+  },
+  {
+    "id": "three-class",
+    "name": "三阶层社会",
+    "en": "three-class society",
+    "definition": "后工业社会中新中产、老中产与新底层在经济资源、文化生活与承认方面分化的诊断。",
+    "example": "同一城市内知识专业人士、传统职业家庭和不稳定劳动者经历不同。",
+    "keywords": "生活方式、教育、两极分化",
+    "chapter": "reckwitz",
+    "priority": "进阶"
+  },
+  {
+    "id": "self-real",
+    "name": "成功的自我实现",
+    "en": "successful self-realization",
+    "definition": "自我表达与外部成就同时成为要求，认可竞争把自我实现变成负担。",
+    "example": "创作者既要真诚独特，也需持续证明作品受到量化认可。",
+    "keywords": "自我表达、绩效、失落",
+    "chapter": "reckwitz",
+    "priority": "进阶"
+  }
+]

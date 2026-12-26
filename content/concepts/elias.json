@@ -1,0 +1,42 @@
+[
+  {
+    "id": "figuration",
+    "name": "型构",
+    "en": "figuration",
+    "definition": "相互依赖的行动者形成不断流变的关系组合，包括动态的权力平衡。",
+    "example": "球赛中的配合格局只有放在两队持续相互调节中才可理解。",
+    "keywords": "相互依赖、过程、权力平衡",
+    "chapter": "elias",
+    "priority": "核心"
+  },
+  {
+    "id": "genesis",
+    "name": "社会生成与心理生成",
+    "en": "sociogenesis and psychogenesis",
+    "definition": "国家、依赖网络等关系的长程变化与身体、自控和情感结构的变形相互关联。",
+    "example": "宫廷礼仪、身份竞争与个体羞耻门槛联动。",
+    "keywords": "国家形成、自控、长程",
+    "chapter": "elias",
+    "priority": "核心"
+  },
+  {
+    "id": "involvement",
+    "name": "投入与超脱",
+    "en": "involvement and detachment",
+    "definition": "研究中的情感卷入和对关系过程的较为拉开距离的认识构成可调节的张力。",
+    "example": "研究群体冲突时既理解成员恐惧，也用长时段资料检验其解释。",
+    "keywords": "卷入、距离、知识生成",
+    "chapter": "elias",
+    "priority": "进阶"
+  },
+  {
+    "id": "time-social",
+    "name": "时间的社会生成",
+    "en": "social genesis of time",
+    "definition": "时间尺度借反复可辨的参照序列协调不同活动，并通过社会化成为自我约束。",
+    "example": "课程表把不同人的作息和活动排布到共享时间规范中。",
+    "keywords": "协调、参照、习得",
+    "chapter": "elias",
+    "priority": "进阶"
+  }
+]

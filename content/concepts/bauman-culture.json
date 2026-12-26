@@ -1,0 +1,32 @@
+[
+  {
+    "id": "exile",
+    "name": "流亡",
+    "en": "exile",
+    "definition": "个人失去原有位置和归属，由此不得不处理既有身份和重新选择生活轨迹的张力。",
+    "example": "毕业离开熟悉社群后，既有身份突然不能指导新生活。",
+    "keywords": "位置、归属、选择",
+    "chapter": "bauman-culture",
+    "priority": "核心"
+  },
+  {
+    "id": "poetic",
+    "name": "诗化社会学",
+    "en": "poetic sociology",
+    "definition": "借想象、叙事与陌生化辨识被习惯和制度遮住的人的可能性。",
+    "example": "通过虚构故事想象被当作个人无能的处境如何由分工制度造成。",
+    "keywords": "陌生化、想象、可能性",
+    "chapter": "bauman-culture",
+    "priority": "核心"
+  },
+  {
+    "id": "culture",
+    "name": "作为实践的文化",
+    "en": "culture as praxis",
+    "definition": "文化既由人的实践生产，也提供后续实践赖以展开的规则、意义与分类。",
+    "example": "社团成员不断用新的方式解释旧礼俗，使礼俗延续又发生变化。",
+    "keywords": "创造、约束、双向",
+    "chapter": "bauman-culture",
+    "priority": "进阶"
+  }
+]

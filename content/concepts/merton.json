@@ -1,0 +1,32 @@
+[
+  {
+    "id": "manifest",
+    "name": "显功能与潜功能",
+    "en": "manifest and latent functions",
+    "definition": "对相关单位适应有贡献的客观后果中，参与者意图之中且认识到的为显功能，未被意图且未被认识的为潜功能。",
+    "example": "迎新活动公开用于传递流程信息，也可能建立长期互助网络。",
+    "keywords": "后果、意图、认知",
+    "chapter": "merton",
+    "priority": "核心"
+  },
+  {
+    "id": "dysfunction",
+    "name": "反功能与功能替代",
+    "en": "dysfunction and functional alternatives",
+    "definition": "反功能指降低特定单位适应的客观后果；功能替代指不同安排可实现相近功能。",
+    "example": "集体签到可能压缩实验时间，分散签到也能核对参与情况。",
+    "keywords": "对象、净效应、可替代",
+    "chapter": "merton",
+    "priority": "核心"
+  },
+  {
+    "id": "middle",
+    "name": "中层理论",
+    "en": "middle-range theory",
+    "definition": "在孤立经验命题和包罗一切的体系之间组织范围明确、可经验检验的解释。",
+    "example": "用地位参照解释特定群体的满意度落差，再以调查检验适用条件。",
+    "keywords": "限定范围、机制、检验",
+    "chapter": "merton",
+    "priority": "进阶"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "field",
+    "name": "场域",
+    "en": "field, champ",
+    "definition": "由行动者位置之间的客观关系构成、围绕特定赌注和资本运作的相对自主空间。",
+    "example": "学术场域中学科同行的声誉与市场人气不完全等价。",
+    "keywords": "位置、赌注、相对自主",
+    "chapter": "bourdieu",
+    "priority": "核心"
+  },
+  {
+    "id": "habitus",
+    "name": "惯习",
+    "en": "habitus",
+    "definition": "社会经历沉淀成持久且可迁移的倾向，生成适合或偏离现有情境的即兴实践。",
+    "example": "长期参与辩论的人在陌生讨论中也习惯追问前提。",
+    "keywords": "身体化、倾向、生成",
+    "chapter": "bourdieu",
+    "priority": "核心"
+  },
+  {
+    "id": "capital",
+    "name": "资本及其转换",
+    "en": "forms of capital",
+    "definition": "经济、文化与社会等资本是关系中可积累的资源；得到有效承认时可具有符号资本的效力。",
+    "example": "家庭资源可投入训练并经由证书转成制度化文化资本。",
+    "keywords": "资源、转换、承认",
+    "chapter": "bourdieu",
+    "priority": "进阶"
+  },
+  {
+    "id": "distinction",
+    "name": "区分",
+    "en": "distinction",
+    "definition": "品味判断在区分对象和生活方式的同时，也把判断者定位在关系性的阶级空间。",
+    "example": "以自然且高雅的口吻评价音乐，可能映射长期教育机会。",
+    "keywords": "品味、分类者、社会空间",
+    "chapter": "bourdieu",
+    "priority": "进阶"
+  },
+  {
+    "id": "symbolic",
+    "name": "符号暴力",
+    "en": "symbolic violence",
+    "definition": "支配通过行动者共享的分类和评价图式，因被承认而常被误认为自然或应得。",
+    "example": "只把某阶层的表达风格视作‘天生有能力’，让差异被合理化。",
+    "keywords": "承认、误识、分类",
+    "chapter": "bourdieu",
+    "priority": "进阶"
+  },
+  {
+    "id": "scholastic",
+    "name": "学究谬误",
+    "en": "scholastic fallacy",
+    "definition": "把研究者在脱离现场压力时建立的理论逻辑，错误地归给在实践中行动的人。",
+    "example": "将球员瞬间作出的惯常调整解释为随时在求解完整模型。",
+    "keywords": "研究者位置、实践感、反思",
+    "chapter": "bourdieu",
+    "priority": "进阶"
+  },
+  {
+    "id": "reflexivity",
+    "name": "社会学反思性",
+    "en": "sociological reflexivity",
+    "definition": "主动把研究者、学术场域和用于观察的分类工具纳入对象化。",
+    "example": "调查教育时说明抽样方式与研究者的学校经历怎样影响问题设置。",
+    "keywords": "对象化、位置、知识条件",
+    "chapter": "bourdieu",
+    "priority": "进阶"
+  }
+]

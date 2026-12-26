@@ -1,0 +1,15 @@
+/materials/
+/.local/
+/node_modules/
+/dist/
+/SOURCES.md
+/COVERAGE.md
+/PROGRESS.md
+.env
+.env.*
+*.log
+*.pdf
+*.docx
+*.pptx
+*.mp3
+*.wav

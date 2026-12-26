@@ -1,0 +1,52 @@
+[
+  {
+    "id": "dramaturgy",
+    "name": "拟剧论与印象经营",
+    "en": "dramaturgy and impression management",
+    "definition": "互动者借场景、表达与合作维持特定的情境定义以及可被他人承认的自我呈现。",
+    "example": "答辩团队在走廊排练，在评委面前维护共同的专业表现。",
+    "keywords": "前台、后台、呈现",
+    "chapter": "goffman",
+    "priority": "核心"
+  },
+  {
+    "id": "face",
+    "name": "脸面与面子工作",
+    "en": "face and face-work",
+    "definition": "脸面是行动者在特定接触中所主张的正面社会价值，面子工作用于预防或修复它的破损。",
+    "example": "同伴口误时，其他人给出善意改述，让活动能继续。",
+    "keywords": "正面价值、修补、仪式",
+    "chapter": "goffman",
+    "priority": "核心"
+  },
+  {
+    "id": "frame",
+    "name": "框架",
+    "en": "frame",
+    "definition": "组织经验的解释原则，参与者据此辨认正在发生的活动。",
+    "example": "同一记推搡被判断为排练、玩笑或冲突，会产生不同行动。",
+    "keywords": "情境定义、经验组织、调谐",
+    "chapter": "goffman",
+    "priority": "进阶"
+  },
+  {
+    "id": "total",
+    "name": "总体性机构",
+    "en": "total institution",
+    "definition": "把原本分开的睡眠、劳动和休闲等生活领域集中在同一权威与场所下集体组织的机构。",
+    "example": "高度封闭的寄宿机构统一日程与个人物品管理，入所者发展非正式自我保护策略。",
+    "keywords": "集中管理、角色剥夺、次级调适",
+    "chapter": "goffman",
+    "priority": "进阶"
+  },
+  {
+    "id": "stigma",
+    "name": "污名",
+    "en": "stigma",
+    "definition": "在特定社会关系中，某一属性与被期待的身份产生落差，使持有者被贬损。",
+    "example": "因既往病史而被视为不可靠，主体选择在不同场合控制信息。",
+    "keywords": "受损身份、差距、信息管理",
+    "chapter": "goffman",
+    "priority": "进阶"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "significant",
+    "name": "有意义的符号",
+    "en": "significant symbol",
+    "definition": "唤起行动者自身与他人可相互理解的反应倾向，使行动者能通过符号预期彼此行动。",
+    "example": "队员喊出共同理解的战术口令，自己也据此调整站位。",
+    "keywords": "姿态、共同反应、预期",
+    "chapter": "interaction",
+    "priority": "核心"
+  },
+  {
+    "id": "me-i",
+    "name": "主我与客我",
+    "en": "I and Me",
+    "definition": "客我是个体所采纳的有组织的他人态度，主我是个体对这些态度作出的具有开放性的回应。",
+    "example": "知道同学期待自己遵守讨论礼仪，仍可能即兴提出出乎意料的异议。",
+    "keywords": "他人态度、回应、自我",
+    "chapter": "interaction",
+    "priority": "核心"
+  },
+  {
+    "id": "other",
+    "name": "概化他人",
+    "en": "generalized other",
+    "definition": "由有组织的共同体活动所形成的一般态度和角色期待，个体以此组织自身行动。",
+    "example": "球员不仅模仿一个队友，还理解比赛中所有位置的规则关联。",
+    "keywords": "共同体、有组织规则、比赛",
+    "chapter": "interaction",
+    "priority": "进阶"
+  },
+  {
+    "id": "blumer",
+    "name": "符号互动论三原则",
+    "en": "three premises of symbolic interactionism",
+    "definition": "人基于事物对自己的意义行动，意义产生于互动，并在解释过程中被处理和修改。",
+    "example": "相同的教室沉默可在后续讨论中从冷淡改读为认真思考。",
+    "keywords": "意义、互动、解释",
+    "chapter": "interaction",
+    "priority": "进阶"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "conflict-function",
+    "name": "冲突的功能",
+    "en": "functions of social conflict",
+    "definition": "冲突在特定条件下可强化边界、表达不满和促成制度适应，其方向取决于冲突议题和结构弹性。",
+    "example": "开放申诉让宿舍矛盾进入协商，积累到打击基本信任时则可能瓦解合作。",
+    "keywords": "边界、表达、调整",
+    "chapter": "conflict",
+    "priority": "核心"
+  },
+  {
+    "id": "realistic",
+    "name": "现实性与非现实性冲突",
+    "en": "realistic and nonrealistic conflict",
+    "definition": "前者指向具体目标，后者主要释放紧张；同一事件中两种动因可以并存。",
+    "example": "就评分规则提出申诉与把积累的挫败向替罪者发泄。",
+    "keywords": "目标、紧张、对象",
+    "chapter": "conflict",
+    "priority": "核心"
+  },
+  {
+    "id": "authority",
+    "name": "强制性协调组合",
+    "en": "imperatively coordinated association",
+    "definition": "以命令和服从的权威职位组织起来的社会组合，职位分布产生利益对立。",
+    "example": "有任免权的管理层和接受安排的雇员拥有不同结构位置。",
+    "keywords": "职位、权威、强制",
+    "chapter": "conflict",
+    "priority": "进阶"
+  },
+  {
+    "id": "quasi",
+    "name": "准团体与利益团体",
+    "en": "quasi-group and interest group",
+    "definition": "潜在利益相同的同类地位集合在具备组织条件后，有可能成为具有明确纲领和持续互动的利益团体。",
+    "example": "临时工从共同面临排班问题到成立代表小组并提出诉求。",
+    "keywords": "潜在利益、组织、显性",
+    "chapter": "conflict",
+    "priority": "进阶"
+  }
+]

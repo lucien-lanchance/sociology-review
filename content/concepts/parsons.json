@@ -1,0 +1,62 @@
+[
+  {
+    "id": "unit-act",
+    "name": "单元行动",
+    "en": "unit act",
+    "definition": "有行动者朝向目的，在情境给定的条件下选择可控手段，选择受规范取向引导的分析单位。",
+    "example": "学生选择准备课程的方式，时间是约束，读书是手段，学术诚信限定选择。",
+    "keywords": "行动者、目的、手段、条件、规范",
+    "chapter": "parsons",
+    "priority": "核心"
+  },
+  {
+    "id": "utilitarian",
+    "name": "功利主义两难",
+    "en": "utilitarian dilemma",
+    "definition": "仅以理性手段连接个人目的时，若目的随机便难以解释稳定秩序，若目的由外在条件决定又抹去意愿。",
+    "example": "所有人抢用稀缺教室，知道成本与收益也不足以推出会遵守预约规则。",
+    "keywords": "目的来源、意愿、秩序",
+    "chapter": "parsons",
+    "priority": "核心"
+  },
+  {
+    "id": "systems",
+    "name": "行动的三重系统",
+    "en": "three systems of action",
+    "definition": "人格、社会与文化分别分析需要倾向、角色互动和象征价值，借内化与制度化相互联系。",
+    "example": "守时既是内化的责任感，也嵌入职位要求与共享价值。",
+    "keywords": "人格、社会、文化",
+    "chapter": "parsons",
+    "priority": "进阶"
+  },
+  {
+    "id": "pattern",
+    "name": "模式变项",
+    "en": "pattern variables",
+    "definition": "界定行动取向的五组分析性两项选择，如普遍主义与特殊主义、情感性与情感中立性。",
+    "example": "老师公开评分按同一标准，和基于私人关系给分属于不同取向。",
+    "keywords": "情感性、普遍主义、成就、专一、自我取向",
+    "chapter": "parsons",
+    "priority": "进阶"
+  },
+  {
+    "id": "agil",
+    "name": "AGIL 功能框架",
+    "en": "AGIL paradigm",
+    "definition": "持续存在的行动系统面临适应、目标达成、整合和潜在模式维持四类功能问题。",
+    "example": "公益组织筹资、定项目目标、协调伙伴、培养价值认同，分别可从四个功能维度分析。",
+    "keywords": "适应、目标、整合、维模",
+    "chapter": "parsons",
+    "priority": "进阶"
+  },
+  {
+    "id": "parsons-change",
+    "name": "分化与纳入",
+    "en": "differentiation and inclusion",
+    "definition": "分化、适应性提升、纳入、价值普遍化构成分析社会变迁的关联过程。",
+    "example": "大学专业分化、扩招并采用能容纳更多群体的共同规则。",
+    "keywords": "分化、适应、纳入、价值普遍化",
+    "chapter": "parsons",
+    "priority": "进阶"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "discipline",
+    "name": "规训",
+    "en": "disciplinary power",
+    "definition": "借空间分配、时间安排、操练、层级监视、规范判断及检查塑造个体身体的权力技术。",
+    "example": "训练规章把动作拆解，逐项记录后按照标准纠正。",
+    "keywords": "身体、训练、检查",
+    "chapter": "foucault",
+    "priority": "核心"
+  },
+  {
+    "id": "panopticon",
+    "name": "全景敞视主义",
+    "en": "panopticism",
+    "definition": "以可见性的非对称组织自我约束，被观察者无法确认何时有人观察。",
+    "example": "持续可能被抽查的工作记录让成员主动调节报告方式。",
+    "keywords": "可见性、不可确认、内化监视",
+    "chapter": "foucault",
+    "priority": "核心"
+  },
+  {
+    "id": "genealogy",
+    "name": "知识考古学与权力谱系学",
+    "en": "archaeology and genealogy",
+    "definition": "考古学说明话语的历史形成规则；谱系学追索知识、权力和实践偶然结合的过程。",
+    "example": "先问哪些说法曾能被承认为医学知识，再问医院制度和分类实践怎样参与形成它。",
+    "keywords": "话语规则、发生、偶然",
+    "chapter": "foucault",
+    "priority": "进阶"
+  },
+  {
+    "id": "biopower",
+    "name": "生命权力",
+    "en": "biopower",
+    "definition": "把生命及其变动纳入治理的现代权力形式，可涉及身体规训与人口层面调节。",
+    "example": "人口死亡率与患病率的统计被用于调整公共卫生政策。",
+    "keywords": "身体、人口、调节",
+    "chapter": "foucault",
+    "priority": "进阶"
+  },
+  {
+    "id": "governmentality",
+    "name": "治理术",
+    "en": "governmentality",
+    "definition": "以管理和引导可能行动的方式治理，联结知识、技术、人口考量与主体自我治理。",
+    "example": "个人根据风险评级调整自我管理，制度同时塑造可供选择的路径。",
+    "keywords": "引导行动、知识、主体",
+    "chapter": "foucault",
+    "priority": "进阶"
+  },
+  {
+    "id": "subjectivation",
+    "name": "主体化与自我技术",
+    "en": "subjectivation and technologies of the self",
+    "definition": "主体在权力知识关系中形成，也可以通过一系列实践重塑与自己的关系。",
+    "example": "用规训式考核反省自身，或经重新审视标准改变其评价方式。",
+    "keywords": "主体、真理、自我关系",
+    "chapter": "foucault",
+    "priority": "进阶"
+  }
+]

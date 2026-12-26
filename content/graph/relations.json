@@ -1,0 +1,149 @@
+[
+  {
+    "from": "garfinkel",
+    "to": "parsons",
+    "type": "批判",
+    "topic": 0,
+    "claim": "同问秩序如何可能，加芬克尔批评用内化预先解释能动的判断与现场秩序。"
+  },
+  {
+    "from": "parsons",
+    "to": "merton",
+    "type": "发展",
+    "topic": 5,
+    "claim": "默顿在保留功能分析的同时，批判其过强的整体和普遍性假设。"
+  },
+  {
+    "from": "conflict",
+    "to": "merton",
+    "type": "横向比较",
+    "topic": 0,
+    "claim": "比较冲突对组织整合的效果与默顿强调的不同单位受益或受损。"
+  },
+  {
+    "from": "conflict",
+    "to": "parsons",
+    "type": "批判",
+    "topic": 2,
+    "claim": "达伦多夫以权威职位及强制为分析起点，批评只用共识推导秩序。"
+  },
+  {
+    "from": "interaction",
+    "to": "goffman",
+    "type": "横向比较",
+    "topic": 3,
+    "claim": "米德从角色理解生成自我，戈夫曼从情境互动分析自我的呈现和维护。"
+  },
+  {
+    "from": "goffman",
+    "to": "garfinkel",
+    "type": "横向比较",
+    "topic": 4,
+    "claim": "两者都研究日常情境。戈夫曼关注互动秩序的形式，加芬克尔关注成员怎样生产秩序的可识别性。"
+  },
+  {
+    "from": "homans",
+    "to": "blau",
+    "type": "发展",
+    "topic": 1,
+    "claim": "布劳发展交换分析，并反对用个人心理直接推出制度结构。"
+  },
+  {
+    "from": "garfinkel",
+    "to": "blau",
+    "type": "横向比较",
+    "topic": 5,
+    "claim": "常人方法学展示科学描述的情境性。布劳以演绎与经验可证伪为科学标准。"
+  },
+  {
+    "from": "blau",
+    "to": "frankfurt",
+    "type": "横向比较",
+    "topic": 5,
+    "claim": "布劳主张形式严密与经验检验，批判理论还考察研究分类和目标的社会条件。"
+  },
+  {
+    "from": "frankfurt",
+    "to": "habermas",
+    "type": "发展",
+    "topic": 6,
+    "claim": "哈贝马斯延续理性批判，并以生活世界中的沟通重建批判的基点。"
+  },
+  {
+    "from": "habermas",
+    "to": "interaction",
+    "type": "共同来源／对话",
+    "topic": 4,
+    "claim": "哈贝马斯借助米德的符号互动和主体间性资源说明交往中的角色承担。"
+  },
+  {
+    "from": "giddens",
+    "to": "bourdieu",
+    "type": "横向比较",
+    "topic": 1,
+    "claim": "共同反对行动与结构二元论。吉登斯突出结构二重性，布尔迪厄强调社会位置与实践感。"
+  },
+  {
+    "from": "bourdieu",
+    "to": "eribon",
+    "type": "横向比较",
+    "topic": 3,
+    "claim": "资本、惯习和轨迹可与埃里蓬关于家庭及迁移的自我分析并读。"
+  },
+  {
+    "from": "bourdieu",
+    "to": "elias",
+    "type": "横向比较",
+    "topic": 7,
+    "claim": "布尔迪厄考察位置如何沉淀为倾向，埃利亚斯追索相互依赖和长程自控。"
+  },
+  {
+    "from": "elias",
+    "to": "foucault",
+    "type": "横向比较",
+    "topic": 7,
+    "claim": "都能解释身体自我约束，埃利亚斯强调长程相互依赖，福柯强调历史技术和规训。"
+  },
+  {
+    "from": "foucault",
+    "to": "bourdieu",
+    "type": "横向比较",
+    "topic": 2,
+    "claim": "权力通过身体和分类运作，共同反对只把权力等同于外在强制。"
+  },
+  {
+    "from": "habermas",
+    "to": "rosa",
+    "type": "发展",
+    "topic": 6,
+    "claim": "罗萨延续批判理论对社会病理的诊断，将时间结构、异化和世界关系置于中心。"
+  },
+  {
+    "from": "rosa",
+    "to": "reckwitz",
+    "type": "横向比较",
+    "topic": 8,
+    "claim": "罗萨解释为何必须提速，莱克维茨解释何以必须显得独特。"
+  },
+  {
+    "from": "bauman-modern",
+    "to": "bauman-liquid",
+    "type": "发展",
+    "topic": 6,
+    "claim": "鲍曼持续考察排斥，分析重心从国家规划的秩序化发展到流动社会的风险个体化。"
+  },
+  {
+    "from": "bauman-liquid",
+    "to": "rosa",
+    "type": "横向比较",
+    "topic": 6,
+    "claim": "共同诊断现代制度对行动者的要求，分别强调流动性与加速。"
+  },
+  {
+    "from": "bauman-culture",
+    "to": "bauman-modern",
+    "type": "发展",
+    "topic": 6,
+    "claim": "鲍曼对文化分类和秩序的分析，为理解现代性如何生产陌生人和排斥提供线索。"
+  }
+]

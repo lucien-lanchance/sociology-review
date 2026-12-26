@@ -1,0 +1,52 @@
+[
+  {
+    "id": "indexical",
+    "name": "索引性及不可疗救性",
+    "en": "indexicality and irremediability",
+    "definition": "表达的意义依赖具体活动、共同背景和后续说明，追加说明也会继续依赖其他背景。",
+    "example": "实验室说‘按上次那个口径’，查到文档后仍须知道适用批次。",
+    "keywords": "情境依赖、索引链、实践理性",
+    "chapter": "garfinkel",
+    "priority": "核心"
+  },
+  {
+    "id": "account",
+    "name": "可说明性与反身性",
+    "en": "accountability and reflexivity",
+    "definition": "成员把行动组织成可识别、可描述的样子，描述和说明同时参与构成所描述的秩序。",
+    "example": "会议记录把若干交流确立为有效表决，由此让决定成为可追认的制度事实。",
+    "keywords": "可识别、说明、共同构成",
+    "chapter": "garfinkel",
+    "priority": "核心"
+  },
+  {
+    "id": "breach",
+    "name": "破坏性实验",
+    "en": "breaching experiment",
+    "definition": "有意扰动被当作理所当然的背景期待，通过困惑和修复展示常人秩序生产。",
+    "example": "熟悉的同伴突然要求逐字澄清每一句寒暄，谈话者会尝试恢复情境定义。",
+    "keywords": "背景期待、扰动、修复",
+    "chapter": "garfinkel",
+    "priority": "进阶"
+  },
+  {
+    "id": "judgment",
+    "name": "规范内化模式批判",
+    "en": "critique of the internalization model",
+    "definition": "若把规则遵守归因于已完成的内化，容易忽略普通人有能力解释局部情境并生产可辨认的秩序。",
+    "example": "请假条例相同，各单位仍需判断在线代签在何种情境下有效。",
+    "keywords": "判断能力、权宜成就、秩序",
+    "chapter": "garfinkel",
+    "priority": "进阶"
+  },
+  {
+    "id": "local-cohort",
+    "name": "局部生产同期群",
+    "en": "local production cohort",
+    "definition": "在同一局部活动中，凭成员能力共同持续生产可辨识结构的参与者。",
+    "example": "档案员与来访者通过审核和更正处理共同生产‘有效材料’。",
+    "keywords": "局部实践、成员资格、组织",
+    "chapter": "garfinkel",
+    "priority": "进阶"
+  }
+]

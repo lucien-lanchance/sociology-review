@@ -1,0 +1,62 @@
+[
+  {
+    "id": "acceleration",
+    "name": "社会加速的三个维度",
+    "en": "dimensions of social acceleration",
+    "definition": "技术过程加快、制度和文化变化加快，以及生活中单位时间内行动和体验密度提高。",
+    "example": "通信更快、软件规范更新更频繁、一天需要处理的信息更多，是不同过程。",
+    "keywords": "技术、变迁、节奏",
+    "chapter": "rosa",
+    "priority": "核心"
+  },
+  {
+    "id": "cycle",
+    "name": "加速循环",
+    "en": "cycle of acceleration",
+    "definition": "技术加速扩展可能性并促进社会变迁，变迁缩短稳定预期并压紧生活节奏，时间匮乏又推动技术提速。",
+    "example": "线上审批提速后办件更多，组织提高时效指标，继续寻找更快的软件。",
+    "keywords": "反馈、增长、时间压力",
+    "chapter": "rosa",
+    "priority": "核心"
+  },
+  {
+    "id": "desync",
+    "name": "去同步化",
+    "en": "desynchronization",
+    "definition": "社会领域的变化速率不同步，导致协调受损，可能产生民主审议、生态和文化再生产危机。",
+    "example": "平台规则每天变动，参与公共协商需要数月才能完成。",
+    "keywords": "速率不均、协调、审议",
+    "chapter": "rosa",
+    "priority": "进阶"
+  },
+  {
+    "id": "alienation",
+    "name": "五维异化",
+    "en": "alienation across five dimensions",
+    "definition": "世界关系不能被主体有效吸纳和回应，涉及空间、物、行动、时间、自我及其社会世界。",
+    "example": "短租和赶工令居所难以安顿，工具不停更换，行动与经历难以沉淀。",
+    "keywords": "空间、物、行动、时间、自我",
+    "chapter": "rosa",
+    "priority": "进阶"
+  },
+  {
+    "id": "resonance",
+    "name": "共鸣",
+    "en": "resonance",
+    "definition": "主体受世界触动并以自身声音回应，双方关系发生变化，其发生和结果不能被完全控制。",
+    "example": "读一本书产生出乎预期的回应，改变了自己提问和继续阅读的方式。",
+    "keywords": "触动、回应、转变、不可控",
+    "chapter": "rosa",
+    "priority": "进阶"
+  },
+  {
+    "id": "stabilization",
+    "name": "动态稳定",
+    "en": "dynamic stabilization",
+    "definition": "现代制度需要增长、创新和加速才能维持原有结构或位置。",
+    "example": "高校即使只想保持原有地位，也可能必须持续提高资源投入。",
+    "keywords": "增长、竞争、维持",
+    "chapter": "rosa",
+    "priority": "进阶"
+  }
+]

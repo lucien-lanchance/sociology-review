@@ -1,0 +1,32 @@
+[
+  {
+    "id": "success",
+    "name": "成功与刺激命题",
+    "en": "success and stimulus propositions",
+    "definition": "行为反复获得报酬时更易重现，先前同类情境下获报的行动也更可能在相似刺激下再现。",
+    "example": "讨论发言得到赞许后，成员在同类会上更愿再次分享。",
+    "keywords": "报酬反复、相似线索、重现",
+    "chapter": "homans",
+    "priority": "核心"
+  },
+  {
+    "id": "satiation",
+    "name": "剥夺—满足命题",
+    "en": "deprivation–satiation proposition",
+    "definition": "近期重复得到同类报酬越多，额外同类报酬通常越不值钱。",
+    "example": "连续多次得到同一种徽章，下一枚的激励作用下降。",
+    "keywords": "近期、重复、边际价值",
+    "chapter": "homans",
+    "priority": "核心"
+  },
+  {
+    "id": "homans-rational",
+    "name": "理性命题",
+    "en": "rationality proposition",
+    "definition": "在备选行动间，行动者倾向选择当下认定结果价值和实现概率乘积更高者。",
+    "example": "在同一小时内权衡有把握的小任务和更高回报却不确定的任务。",
+    "keywords": "备选、价值、概率",
+    "chapter": "homans",
+    "priority": "进阶"
+  }
+]
