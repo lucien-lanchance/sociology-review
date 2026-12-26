@@ -87,6 +87,15 @@ progress { width: 100%; max-width: 7rem; height: .4rem; background: #d2e0cc44; a
 .card-meta button { white-space:nowrap; }
 .reading-concept { border-left:2px solid var(--line); padding:.05rem 0 .05rem .85rem; margin:.9rem 0; }
 .chapter-summary { padding:.75rem 1rem; border-left:3px solid var(--accent); background:var(--tint); border-radius:0 5px 5px 0; }
+.explain-part { margin:1rem 0; max-width:53rem; }
+.explain-part + .explain-part { padding-top:.65rem; border-top:1px solid var(--line); }
+.explain-part h3 { font-size:1.05rem; color:var(--accent); }
+.explain-example { background:var(--tint); padding:.65rem .85rem; border-radius:6px; }
+.explain-example strong { color:var(--accent); font-size:.83rem; }
+.explain-example p { margin:.3rem 0 0; }
+.book-terms > div { padding:.55rem 0; border-bottom:1px solid var(--line); }
+.book-terms dt { font-weight:700; }
+.book-terms dd { margin:.25rem 0 .15rem; line-height:1.75; }
 .timeline-idea { display:block; margin-top:.3rem; font-size:.85rem; line-height:1.55; color:var(--muted); }
 .map-entry { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-top:1rem; padding:.95rem 1.15rem; border:1px solid var(--line); border-radius:8px; background:var(--tint); }
 .map-entry strong,.map-entry div span { display:block; }

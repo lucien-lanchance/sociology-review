@@ -6,6 +6,7 @@ import exercises from '../content/questions/exercises.json'
 import courseMap from '../content/graph/course-map.json'
 import pastExamData from '../content/questions/past-exams.json'
 import examPredictions from '../content/questions/exam-predictions.json'
+import chapterGuideData from '../content/chapter-guides.json'
 
 export interface Chapter {
   id: string; order: number; title: string; author: string; date: string; school: string
@@ -18,7 +19,10 @@ export interface Concept {
   plain: string; confusedWith?: string; distinction?: string
 }
 interface Note { status: string; refs: string[]; focus: string; reflection: string }
-interface Course { sources: Record<string, string>; notes: Record<string, Note>; conceptRefs: Record<string, string[]>; exam: string; uncertain: string }
+interface LectureGuide { title: string; text: string; refs: string[] }
+interface Course { sources: Record<string, string>; notes: Record<string, Note>; conceptRefs: Record<string, string[]>; exam: string; uncertain: string; lectureGuides?: Record<string, LectureGuide[]> }
+interface ChapterGuide { title: string; explanation: string; example: string; distinction: string }
+export const chapterGuides: Record<string, ChapterGuide[]> = chapterGuideData
 export const course = courseNotes as Course | null
 export const chapters = Object.values(import.meta.glob<Chapter>('../content/chapters/*.json', { eager: true, import: 'default' })).sort((a,b) => a.order-b.order)
 export const concepts = Object.values(import.meta.glob<Concept[]>('../content/concepts/*.json', { eager: true, import: 'default' })).flat()

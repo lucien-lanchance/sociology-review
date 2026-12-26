@@ -1,12 +1,13 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { CourseMap, mapUrl } from './CourseMap'
-import { chapters, chapterById, concepts, conceptById, conceptsFor, conceptPeers, comparisons, relations, relationsFor, topics, course, questions, kinds, pastExams, pastExamItems, examPredictions, type Concept, type Chapter } from './data'
+import book from '../content/goffman-reading.json'
+import { chapters, chapterById, chapterGuides, concepts, conceptById, conceptsFor, conceptPeers, comparisons, relations, relationsFor, topics, course, questions, kinds, pastExams, pastExamItems, examPredictions, type Concept, type Chapter } from './data'
 import './styles.css'
 
 const nav = [
   ['/', '学期总览', '⌂'], ['/map', '全课程知识图谱', '⊞'], ['/flow', '理论脉络', '⌘'], ['/concepts', '概念词典', '▤'],
-  ['/compare', '理论比较', '⇄'], ['/exam', '考试题库', '◇'], ['/past-exams', '往年题与预测', '▧'], ['/cards', '背诵闪卡', '▱'],
+  ['/compare', '理论比较', '⇄'], ['/exam', '考试题库', '◇'], ['/past-exams', '往年题与预测', '▧'], ['/reading', '原著精读', '▤'], ['/cards', '背诵闪卡', '▱'],
 ]
 const levels = ['未学习', '已阅读', '模糊', '已掌握'] as const
 type Level = typeof levels[number]
@@ -17,6 +18,14 @@ const url = (path: string) => '#' + path
 const chapterUrl = (id: string) => '/chapter/' + id
 const conceptUrl = (id: string) => '/concept/' + id
 const chapterName = (id: string) => chapterById[id]?.title ?? id
+const guideSourceExceptions: Record<string,string> = {
+  merton:'依据自学参考课件整理，中层理论部分为背景导读。',
+  conflict:'依据自学参考课件整理。',
+  giddens:'由大纲书目进入的自学导读。',
+  eribon:'依据大纲书目和课堂简述整理，作品分析为背景导读。',
+  elias:'依据当年课件整理。课堂布置为自学。',
+  'bauman-liquid':'依据大纲与鲍曼导论整理，学期末专题为背景导读。',
+}
 const readRoute = () => window.location.hash.slice(1) || '/'
 const loadStudy = (): Study => {
   try {
@@ -100,14 +109,19 @@ function References({ id, concept }: { id: string; concept?: string }) {
   const local = course
   const note = local?.notes[id]
   if (!local || !note) return <p>参考阅读见本章代表著作。案例为复习示例。</p>
-  return <ul className="references">{(concept ? local.conceptRefs?.[concept] ?? [] : note.refs).map(ref => {
+  return <SourceRefs refs={concept ? local.conceptRefs?.[concept] ?? [] : note.refs} sources={local.sources}/>
+}
+function SourceRefs({ refs, sources }: { refs: string[]; sources: Record<string,string> }) {
+  return <ul className="references">{refs.map(ref => {
     const [source, location] = ref.split(':')
-    return <li key={ref}>{local.sources[source] ?? source} · {source.startsWith('T') ? '行' : 'PDF 页'} {location}</li>
+    return <li key={ref}>{sources[source] ?? source} · {source.startsWith('T') ? '行' : 'PDF 页'} {location}</li>
   })}</ul>
 }
 function ChapterPage({ chapter }: { chapter: Chapter }) {
   const [mode,setMode] = useState('精讲')
-  const note = course?.notes[chapter.id]
+  const local = course
+  const note = local?.notes[chapter.id]
+  const lecture = local?.lectureGuides?.[chapter.id]
   const list = conceptsFor(chapter.id)
   return <>
     <Header eyebrow={chapter.date + ' · ' + chapter.school} title={chapter.title} description={chapter.author + ' · ' + chapter.problem}/>
@@ -116,10 +130,24 @@ function ChapterPage({ chapter }: { chapter: Chapter }) {
     <Tabs options={['速记','精讲','考试']} value={mode} onChange={setMode}/>
     <p className="chapter-summary">{chapter.summary}</p>
     {mode==='精讲' && <>
+      {chapter.id==='goffman' && <Link to="/reading" className="button">准备戈夫曼的原著精读 ↗</Link>}
+      <Section title="把理论讲明白">
+        <p className="muted">{guideSourceExceptions[chapter.id] ?? '对照本学期课件与课堂转录整理。'}下列案例为教学示例。</p>
+        {chapterGuides[chapter.id].map(part=><article className="explain-part" key={part.title}>
+          <h3>{part.title}</h3><p>{part.explanation}</p>
+          <div className="explain-example"><strong>举个例子</strong><p>{part.example}</p></div>
+          <p className="muted"><strong>理解时留意</strong> {part.distinction}</p>
+        </article>)}
+      </Section>
+      {local && lecture && <Section title="课堂怎么讲">
+        {lecture.map(part=><article className="reading-concept" key={part.title}>
+          <h3>{part.title}</h3><p>{part.text}</p><SourceRefs refs={part.refs} sources={local.sources}/>
+        </article>)}
+      </Section>}
       <Section title="人物、思想背景与主要著作"><p>{chapter.bio}</p><p>{chapter.background}</p><p className="muted">{chapter.works}</p></Section>
       <Section title="理论框架"><p>{chapter.framework}</p><p>{chapter.logic}</p></Section>
       <Section title="核心概念">{list.map(concept=><article className="reading-concept" key={concept.id}><h3><Link to={conceptUrl(concept.id)}>{concept.name}</Link></h3><small>{concept.en}</small><p>{concept.definition}</p><p className="muted">例：{concept.example}</p></article>)}</Section>
-      {note && <Section title="课程导读与课堂线索"><p>{note.focus}</p><details><summary>展开方法论与答题反思</summary><p>{note.reflection}</p></details></Section>}
+      {note && <Section title="课程复习提要"><details><summary>展开方法论与答题反思</summary><p>{note.focus}</p><p>{note.reflection}</p></details></Section>}
       <Section title="贡献、边界与争议"><p>{chapter.critique}</p></Section>
     </>}
     {mode==='速记' && <Section title="从问题到概念"><p>{chapter.logic}</p><div className="quick-list">{list.map(concept=><p key={concept.id}><Link to={conceptUrl(concept.id)}>{concept.name}</Link> {concept.keywords}</p>)}</div></Section>}
@@ -279,6 +307,7 @@ function Exam({ study, save }: StudyProps) {
   return <>
     <Header eyebrow="检验掌握程度" title="考试题库" description={course?.exam ?? '包括名词解释、简答、论述和材料分析。所有题目均为模拟练习。'}/>
     <Link to="/past-exams" className="button">查看往年题与 2026 预测 ↗</Link>
+    {' '}<Link to="/reading" className="button">准备单本文献精读 ↗</Link>
     <Tabs options={kinds} value={kind} onChange={setKind}/>
     <div className="filters"><Select label="章节" value={ch} choices={chapterChoices} onChange={setCh}/><label className="check"><input type="checkbox" checked={favorites} onChange={event=>setFavorites(event.target.checked)}/>只看收藏</label></div>
     <div className="question-list">{list.map(q=><article key={q.id}>
@@ -332,7 +361,8 @@ function PastExams({ year, focus, study, save }: StudyProps & { year: string; fo
       <a href={url('/past-exams/' + examPredictions.year)} aria-current={year===examPredictions.year?'page':undefined}>2026 猜题</a>
     </nav>
     {selected ? <div className="past-source"><strong>{selected.title}</strong><p>{selected.source}</p><p>{selected.format}</p></div> :
-      <div className="past-source"><strong>2026 年猜题依据</strong><ul>{examPredictions.rules.map(rule=><li key={rule}>{rule}</li>)}</ul></div>}
+      <div className="past-source"><strong>2026 年猜题依据</strong><ul>{examPredictions.rules.map(rule=><li key={rule}>{rule}</li>)}</ul>
+        <Link to="/reading">单本文献精读速通 ↗</Link></div>}
     <label className="check"><input type="checkbox" checked={favorites} onChange={event=>setFavorites(event.target.checked)}/>只看收藏</label>
     {selected ? <div className="question-list">{visible?.map(item=>{
       const label = item.number + (item.points ? ' · ' + item.points + ' 分' : '')
@@ -354,6 +384,32 @@ function PastExams({ year, focus, study, save }: StudyProps & { year: string; fo
       )}</div>
     </Section>)}
     {(selected ? !visible?.length : !visibleGroups.some(group=>group.items.length)) && <p className="empty">当前没有收藏的题目。</p>}
+  </>
+}
+
+function BookReading() {
+  return <>
+    <Header eyebrow="单本文献精读 · 考前速通" title={book.title} description={book.edition}/>
+    <p>{book.why}</p>
+    <p className="chapter-summary">{book.thesis}</p>
+    <Section title="跟着旅馆案例读">
+      {book.scene.map(paragraph=><p key={paragraph}>{paragraph}</p>)}
+    </Section>
+    <Section title="四个概念怎样扣在一起">
+      <dl className="book-terms">{book.terms.map(item=><div key={item.term}><dt>{item.term}</dt><dd>{item.meaning}</dd></div>)}</dl>
+      <Link to="/chapter/goffman">戈夫曼章节精讲 ↗</Link>
+    </Section>
+    <Section title="考场怎么说">
+      <p className="muted">按书名、作者、版本、一个书中细节、一点感想来组织。往年考法来自转述，今年形式以课程通知为准。</p>
+      <p className="chapter-summary">{book.response}</p>
+      {book.followups.map(item=><details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}
+    </Section>
+    <Section title="最后十分钟">
+      <ol>{book.study.map(step=><li key={step}>{step}</li>)}</ol>
+    </Section>
+    <Section title="版本与案例来源">
+      <ul className="references">{book.sources.map(item=><li key={item.url}><a href={item.url}>{item.label}</a></li>)}</ul>
+    </Section>
   </>
 }
 
@@ -395,8 +451,9 @@ type SearchResult = { to:string; title:string; meta:string; terms:string[] }
 const searchIndex: SearchResult[] = [
   {to:'/past-exams',title:'往年题与预测',meta:'期末整卷复习',terms:['真题','2015','2023','参考答案','十五讲','历年试题']},
   {to:'/past-exams/2026',title:'2026 猜题',meta:'模拟预测',terms:['大纲','AI 语料','单本文献精读','理论对话']},
+  {to:'/reading',title:'原著精读 · 日常生活中的自我呈现',meta:'戈夫曼 · 单本文献速通',terms:['前台','后台','剧班','印象管理','出版社','读书感想']},
   {to:'/map',title:'全课程知识图谱',meta:'全学期复习提纲',terms:['总体性','章节概括','基本观点','分论点','跨章节串讲']},
-  ...chapters.map(ch=>({to:chapterUrl(ch.id),title:ch.title,meta:'章节 · '+ch.author,terms:[ch.school,ch.works,ch.problem,ch.bio,ch.background,ch.summary,ch.framework,ch.logic,ch.critique,course?.notes[ch.id]?.focus ?? '',course?.notes[ch.id]?.reflection ?? '']})),
+  ...chapters.map(ch=>({to:chapterUrl(ch.id),title:ch.title,meta:'章节 · '+ch.author,terms:[ch.school,ch.works,ch.problem,ch.bio,ch.background,ch.summary,ch.framework,ch.logic,ch.critique,...chapterGuides[ch.id].flatMap(part=>[part.title,part.explanation]),...(course?.lectureGuides?.[ch.id]?.map(part=>part.text) ?? [])]})),
   ...concepts.map(c=>({to:conceptUrl(c.id),title:c.name,meta:'概念 · '+c.en,terms:[c.definition,c.plain,c.example,c.keywords,c.distinction ?? '',chapterName(c.chapter)]})),
   ...topics.map((topic,i)=>({to:'/flow/'+i,title:topic,meta:'主题',terms:[]})),
   ...comparisons.map(c=>({to:'/compare/'+c.id,title:('title' in c && c.title) || c.chapters.map(chapterName).join(' × '),meta:'理论比较',terms:[c.problem,c.left,c.right,c.example]})),
@@ -443,6 +500,7 @@ function App() {
     case 'concept': page=concept && <ConceptPage concept={concept} {...props}/>;break
     case 'compare': page=<Compare selected={id}/>;break
     case 'exam': page=<Exam {...props}/>;break
+    case 'reading': page=<BookReading/>;break
     case 'past-exams': {
       const year = id ?? pastExams.at(-1)!.year
       if (pastExams.some(exam=>exam.year===year) || year===examPredictions.year) {
