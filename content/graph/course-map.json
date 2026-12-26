@@ -1,0 +1,662 @@
+{
+  "threads": [
+    {
+      "id": "order",
+      "title": "秩序、功能与冲突",
+      "question": "分立的行动者怎样维持秩序？秩序又怎样容纳异议和变迁？",
+      "chapters": [
+        "parsons",
+        "merton",
+        "conflict"
+      ]
+    },
+    {
+      "id": "interaction",
+      "title": "互动、意义与交换",
+      "question": "人们怎样在一次次具体交往中形成自我、可理解的秩序和相互依赖？",
+      "chapters": [
+        "interaction",
+        "goffman",
+        "garfinkel",
+        "homans",
+        "blau"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "行动、结构与权力",
+      "question": "规则、资源与社会位置怎样进入行动和身体？人又怎样维持或改变它们？",
+      "chapters": [
+        "giddens",
+        "bourdieu",
+        "eribon",
+        "elias",
+        "foucault"
+      ]
+    },
+    {
+      "id": "critique",
+      "title": "理性、沟通与批判",
+      "question": "理性在什么条件下成为支配手段？批判与协调可以依靠什么？",
+      "chapters": [
+        "frankfurt",
+        "habermas"
+      ]
+    },
+    {
+      "id": "modernity",
+      "title": "现代性与社会病理",
+      "question": "现代制度如何规划、提速和分配价值？这些变化如何重塑人的生活？",
+      "chapters": [
+        "bauman-culture",
+        "bauman-modern",
+        "bauman-liquid",
+        "rosa",
+        "reckwitz"
+      ]
+    }
+  ],
+  "outlines": {
+    "parsons": [
+      {
+        "title": "行动有目的，也受规范引导",
+        "claim": "秩序难从孤立的个人效用推出来。单元行动要同时交代行动者、目标、情境、手段和规范。",
+        "concepts": [
+          "unit-act",
+          "utilitarian"
+        ]
+      },
+      {
+        "title": "角色把价值与动机接起来",
+        "claim": "文化系统提供共享价值，社会系统将它制度化为角色期待，人格系统通过社会化形成需要倾向。模式变项刻画行动者面临的取向选择。",
+        "concepts": [
+          "systems",
+          "pattern"
+        ]
+      },
+      {
+        "title": "社会系统如何延续和变化",
+        "claim": "AGIL 分析适应、达成目标、整合、模式维持。功能分化带来新的协调任务，也要求纳入更多群体和推广共同价值。",
+        "concepts": [
+          "agil",
+          "parsons-change"
+        ]
+      }
+    ],
+    "merton": [
+      {
+        "title": "把体系问题缩成可检验的问题",
+        "claim": "中层理论从一定范围内的现象出发，提出能用经验检验的解释。",
+        "concepts": [
+          "middle"
+        ]
+      },
+      {
+        "title": "把行动目的与制度后果分开",
+        "claim": "一个做法可能产生参与者预期且认识到的显功能，也可能带来未被意图、未被认识的潜功能。",
+        "concepts": [
+          "manifest"
+        ]
+      },
+      {
+        "title": "问清谁受益、谁受损、是否可替代",
+        "claim": "同一制度可能帮助一个群体却妨碍另一个群体；相近功能也可能由不同安排实现。",
+        "concepts": [
+          "dysfunction"
+        ]
+      }
+    ],
+    "conflict": [
+      {
+        "title": "科塞：冲突可能有整合作用",
+        "claim": "冲突可划清群体边界、表达紧张并促成调整，后果取决于冲突议题和制度是否允许公开表达。",
+        "concepts": [
+          "conflict-function"
+        ]
+      },
+      {
+        "title": "科塞：区别利益争议和紧张释放",
+        "claim": "现实性冲突围绕可争取的目标，非现实性冲突更侧重发泄，二者可在同一事件中并存。",
+        "concepts": [
+          "realistic"
+        ]
+      },
+      {
+        "title": "达伦多夫：权威位置既组织秩序也产生利益对立",
+        "claim": "命令与服从使不同职位具有相异的潜在利益。特定组织条件下，地位相同者可从准团体走向具备纲领的利益团体。",
+        "concepts": [
+          "authority",
+          "quasi"
+        ]
+      }
+    ],
+    "interaction": [
+      {
+        "title": "米德：符号让人预期彼此的回应",
+        "claim": "有意义的符号让发出信号的人也能设想他人的反应，为共同行动创造条件。",
+        "concepts": [
+          "significant"
+        ]
+      },
+      {
+        "title": "米德：自我由角色承担而生成",
+        "claim": "从承担具体他人的角色，进到理解共同体的有组织期待。客我是采纳的社会态度，主我是尚未被完全规定的回答。",
+        "concepts": [
+          "other",
+          "me-i"
+        ]
+      },
+      {
+        "title": "布鲁默：人在解释意义时行动",
+        "claim": "人按事物对自己的意义行事。这些意义来自交往，并在新的互动中继续被解释、修改。",
+        "concepts": [
+          "blumer"
+        ]
+      }
+    ],
+    "goffman": [
+      {
+        "title": "互动靠共同呈现来维持",
+        "claim": "前台表演需要观众和同伴配合，后台则允许准备、调整和修补。面子工作帮助人们在互动受威胁时继续交往。",
+        "concepts": [
+          "dramaturgy",
+          "face"
+        ]
+      },
+      {
+        "title": "框架让人知道眼下是什么事",
+        "claim": "同一个举动可以被看作玩笑、排练或冲突。情境被怎样界定，会改变下一步可以如何回应。",
+        "concepts": [
+          "frame"
+        ]
+      },
+      {
+        "title": "机构和标签改变呈现条件",
+        "claim": "总体性机构集中管理生活，限制人们区分前台与后台。污名则揭示身份期待和所获社会承认之间的落差。",
+        "concepts": [
+          "total",
+          "stigma"
+        ]
+      }
+    ],
+    "garfinkel": [
+      {
+        "title": "规则需要成员在现场应用",
+        "claim": "同一规则在不同场合能否成立，依赖成员的局部判断。扰动背景期待后的修复能显露这些判断方法。",
+        "concepts": [
+          "judgment",
+          "breach"
+        ]
+      },
+      {
+        "title": "解释依赖情境，也参与构成情境",
+        "claim": "索引性说明表达必须依靠场景理解。可说明性意味着行动被做成可以辨认、追问和记录的形式。",
+        "concepts": [
+          "indexical",
+          "account"
+        ]
+      },
+      {
+        "title": "局部行动可以生产制度事实",
+        "claim": "例如审核人员和申请人通过递交、补正、确认，让某项材料在组织里成为有效申请。",
+        "concepts": [
+          "local-cohort"
+        ]
+      }
+    ],
+    "homans": [
+      {
+        "title": "报酬和情境影响行为是否重现",
+        "claim": "一个经常受奖的动作更可能重复，过去受奖时的情境也会影响它何时再次出现。",
+        "concepts": [
+          "success"
+        ]
+      },
+      {
+        "title": "相同报酬的吸引力会变化",
+        "claim": "近期反复得到同一报酬，额外一份的价值通常会下降。",
+        "concepts": [
+          "satiation"
+        ]
+      },
+      {
+        "title": "选择同时涉及价值和可能性",
+        "claim": "在能够选择时，行动者也会估计不同结果何时、以多大把握出现。",
+        "concepts": [
+          "homans-rational"
+        ]
+      }
+    ],
+    "blau": [
+      {
+        "title": "交换可以制度化为权力",
+        "claim": "当一方持续依赖他方掌握的资源，缺少替代、退出或对等回报的机会，互惠关系就可能转化为权力不对称。",
+        "concepts": [
+          "exchange-power"
+        ]
+      },
+      {
+        "title": "人口分布限定交往机会",
+        "claim": "异质性是名义类别间的分散，不平等性是可排序地位的差距，相交性看多条分组线在多大程度上重叠。",
+        "concepts": [
+          "heterogeneity",
+          "inequality",
+          "intersection"
+        ]
+      },
+      {
+        "title": "将结构解释推进到可检验命题",
+        "claim": "结构决定性公理强调位置组成和分布会限定机会。用可操作的指标检验推论，仍须说明研究选择了哪些地位变量。",
+        "concepts": [
+          "structural",
+          "blau-science"
+        ]
+      }
+    ],
+    "giddens": [
+      {
+        "title": "结构既是行动的媒介，也是结果",
+        "claim": "人借已有规则和资源完成事情，反复采用或修改做法，也使结构得以持续或改变。",
+        "concepts": [
+          "duality"
+        ]
+      },
+      {
+        "title": "人可以熟练做事而说不全规则",
+        "claim": "实践意识使行动者维持日常常规，显性说明只能覆盖行动知识的一部分。",
+        "concepts": [
+          "practical"
+        ]
+      },
+      {
+        "title": "现代行动跨越原有在场环境",
+        "claim": "支付、认证和专家系统使关系得以在更广的时空重组，也让日常信任依靠远处的制度。",
+        "concepts": [
+          "disembedding"
+        ]
+      }
+    ],
+    "bourdieu": [
+      {
+        "title": "先找位置、资源与场域规则",
+        "claim": "各个场域有自己的竞争赌注，文化、社会、经济资本的作用取决于该场域承认什么。",
+        "concepts": [
+          "field",
+          "capital"
+        ]
+      },
+      {
+        "title": "再看过去如何沉淀在实践里",
+        "claim": "长期在社会位置上形成的倾向，进入人的品味、身体和判断。区分体现了品味判断如何反过来给判断者分类。",
+        "concepts": [
+          "habitus",
+          "distinction"
+        ]
+      },
+      {
+        "title": "最后问支配如何被承认为自然",
+        "claim": "共享分类图式可能让支配获得正当性。研究者也要反思自己的位置，避免把研究模型当成当事人现场遵循的逻辑。",
+        "concepts": [
+          "symbolic",
+          "scholastic",
+          "reflexivity"
+        ]
+      }
+    ],
+    "eribon": [
+      {
+        "title": "把位置变化放回个人经历",
+        "claim": "教育和迁移让人进入新环境，原生家庭与当前位置之间却可能出现持续的归属张力。",
+        "concepts": [
+          "trajectory"
+        ]
+      },
+      {
+        "title": "把羞耻当作社会经验来解释",
+        "claim": "口音、职业背景或家庭生活受到贬低时，评价可以转化为当事人对自身出身的羞耻感。",
+        "concepts": [
+          "shame"
+        ]
+      },
+      {
+        "title": "把记忆与制度线索并读",
+        "claim": "观察叙事如何交织阶级、性身份与教育机会，再区分个人经验能支持哪些更普遍的推论。",
+        "concepts": [
+          "socioanalysis"
+        ]
+      }
+    ],
+    "elias": [
+      {
+        "title": "把社会看作变化中的相互依赖",
+        "claim": "人的行动彼此限制、彼此促成。由这种相互依赖形成的型构会随力量平衡改变。",
+        "concepts": [
+          "figuration"
+        ]
+      },
+      {
+        "title": "长程依赖变化塑造自我约束",
+        "claim": "国家垄断和依赖链延长，使预见后果、控制情绪和遵守细密礼仪的重要性提高。心理变化要与社会结构变化一起解释。",
+        "concepts": [
+          "genesis"
+        ]
+      },
+      {
+        "title": "时间与观察立场也有社会条件",
+        "claim": "时间标准协调不同活动，久而久之成为自我约束。研究者可在理解当事人的投入与比较历史材料所需的超脱之间调节。",
+        "concepts": [
+          "time-social",
+          "involvement"
+        ]
+      }
+    ],
+    "foucault": [
+      {
+        "title": "从身体上识别规训",
+        "claim": "空间分配、训练、检查和记录生产可观察、可比较的个体。可见性的非对称使人主动调节自己的行动。",
+        "concepts": [
+          "discipline",
+          "panopticon"
+        ]
+      },
+      {
+        "title": "从个体延伸到人口和主体",
+        "claim": "人口的出生、健康与风险成为治理对象。制度也通过安排选项、规范和评价，让人根据特定真理要求自我管理。",
+        "concepts": [
+          "biopower",
+          "governmentality",
+          "subjectivation"
+        ]
+      },
+      {
+        "title": "追问现在的分类如何形成",
+        "claim": "考古学描写特定时期什么能被说成知识；谱系学追踪这些知识如何和制度、身体技术、权力实践相遇。",
+        "concepts": [
+          "genealogy"
+        ]
+      }
+    ],
+    "frankfurt": [
+      {
+        "title": "批判理论把认识条件也当作对象",
+        "claim": "收集和核实事实仍需追问分类工具、研究对象和认识主体处在什么社会关系中。理论反思可以进入改变现实的实践。",
+        "concepts": [
+          "critical",
+          "praxis"
+        ]
+      },
+      {
+        "title": "理性与文化生产有支配的一面",
+        "claim": "计算和控制若垄断合理性的标准，就会遮蔽目的是否正当；商品化的文化生产则通过标准化和表面差别组织消费。",
+        "concepts": [
+          "instrumental",
+          "industry"
+        ]
+      },
+      {
+        "title": "问否定与替代如何可能",
+        "claim": "马尔库塞分析发达工业社会吸纳反对意见的方式；某些艺术形式可以让被习惯遮蔽的经验和生活可能重新被感知。",
+        "concepts": [
+          "one-dimensional",
+          "aesthetics"
+        ]
+      }
+    ],
+    "habermas": [
+      {
+        "title": "从公共交往反思知识与权力",
+        "claim": "公共领域关注公众讨论如何形成公共意见。知识旨趣分析则区分认识活动的技术、理解和解放取向。",
+        "concepts": [
+          "public",
+          "interests"
+        ]
+      },
+      {
+        "title": "以可质疑的理由协调行动",
+        "claim": "沟通参与者能追问言说是否真实、正当、真诚。这个机制为判断交往中的同意提供规范标准。",
+        "concepts": [
+          "communicative",
+          "validity"
+        ]
+      },
+      {
+        "title": "区分两种协调媒介的适用范围",
+        "claim": "金钱与行政权力能协调复杂系统，但当它们替代本应通过协商完成的象征再生产，生活世界就受到殖民。",
+        "concepts": [
+          "colonization"
+        ]
+      }
+    ],
+    "bauman-culture": [
+      {
+        "title": "文化既约束行动，也由行动创造",
+        "claim": "人创造分类和意义，已有分类反过来规定什么能够被理解、期待与尝试。",
+        "concepts": [
+          "culture"
+        ]
+      },
+      {
+        "title": "流亡使位置和归属重新成为问题",
+        "claim": "熟悉的社会位置失效后，行动者必须重新理解自身身份、关系和可选择的生活轨迹。",
+        "concepts": [
+          "exile"
+        ]
+      },
+      {
+        "title": "社会学把熟悉世界重新变成可提问的对象",
+        "claim": "借文学、叙事与想象辨认被习惯遮蔽的可能，让原本被体验为私人失败的问题重新进入社会分析。",
+        "concepts": [
+          "poetic"
+        ]
+      }
+    ],
+    "bauman-modern": [
+      {
+        "title": "现代秩序生产也会生产排斥",
+        "claim": "园丁式治理先定义理想秩序，再将不能顺利纳入分类的人视作治理问题。陌生人暴露这种分类的边界。",
+        "concepts": [
+          "gardener",
+          "stranger"
+        ]
+      },
+      {
+        "title": "组织分工改变谁需要作道德判断",
+        "claim": "层级服从、行动距离和分工使行动者只看到执行环节，技术合规容易取代对完整后果的道德评价。解释大屠杀还须交代历史条件。",
+        "concepts": [
+          "adiaphora"
+        ]
+      }
+    ],
+    "bauman-liquid": [
+      {
+        "title": "关系和制度更难提供长期定位",
+        "claim": "职业、共同体和身份越来越要求反复调整，能主动利用流动的人与被迫流动的人面临不同后果。",
+        "concepts": [
+          "liquid"
+        ]
+      },
+      {
+        "title": "结构性问题以个人选择的形式出现",
+        "claim": "就业、迁移和保障的不确定性变成个人管理风险的责任；社会参与也可能取决于能否持续消费。",
+        "concepts": [
+          "individualization",
+          "consumer"
+        ]
+      }
+    ],
+    "rosa": [
+      {
+        "title": "三个加速过程彼此强化",
+        "claim": "技术提速、社会变迁提速、生活节奏加快相互推动。组织为了维持当前位置，反而需要持续增长和创新。",
+        "concepts": [
+          "acceleration",
+          "cycle",
+          "stabilization"
+        ]
+      },
+      {
+        "title": "加速的后果取决于不同过程能否协调",
+        "claim": "民主审议、照护与生态有各自的时间条件。节奏不相称时，协调会受损，行动也难沉淀为有意义的经验。",
+        "concepts": [
+          "desync",
+          "alienation"
+        ]
+      },
+      {
+        "title": "用世界关系来衡量社会生活",
+        "claim": "共鸣指主体能被触动、以自己的声音回应，并在回应中改变。它不能被制度按绩效指标保证交付。",
+        "concepts": [
+          "resonance"
+        ]
+      }
+    ],
+    "reckwitz": [
+      {
+        "title": "标准化与独异化可以并行",
+        "claim": "通用基础设施继续支撑社会运作，与此同时，文化化让商品、地点与个人参与争夺不可替代的价值。",
+        "concepts": [
+          "universal",
+          "singularity",
+          "culturalization"
+        ]
+      },
+      {
+        "title": "文化也在划分群体边界",
+        "claim": "超文化从广泛资源中组合自我表达；文化本质主义围绕被定义为固定本质的集体身份组织认同。",
+        "concepts": [
+          "hyper"
+        ]
+      },
+      {
+        "title": "自我实现是分层竞争",
+        "claim": "各阶层拥有不同的文化资本、工作稳定性和可见性。新中产也面临同时保持独特、取得外部认可的压力。",
+        "concepts": [
+          "three-class",
+          "self-real"
+        ]
+      }
+    ]
+  },
+  "paths": [
+    {
+      "id": "order-production",
+      "title": "秩序是遵守规则，还是做出彼此认可的行动？",
+      "steps": [
+        {
+          "chapter": "parsons",
+          "concept": "systems",
+          "point": "规范通过角色与社会化形成共享期待。"
+        },
+        {
+          "chapter": "garfinkel",
+          "concept": "judgment",
+          "via": "批判",
+          "point": "即使共享规范，成员仍得判断规则何时、如何适用。"
+        },
+        {
+          "chapter": "habermas",
+          "concept": "validity",
+          "via": "横向比较",
+          "point": "当规则遇到异议，考察参与者用什么理由协商其正当性。"
+        }
+      ],
+      "compare": "parsons-garfinkel"
+    },
+    {
+      "id": "from-action-to-power",
+      "title": "从一次互惠，怎样走到结构性的权力？",
+      "steps": [
+        {
+          "chapter": "homans",
+          "concept": "success",
+          "point": "报酬与重复解释一类交换行为为什么继续发生。"
+        },
+        {
+          "chapter": "blau",
+          "concept": "exchange-power",
+          "via": "发展",
+          "point": "长期不对称的资源依赖可形成交换权力。"
+        },
+        {
+          "chapter": "bourdieu",
+          "concept": "symbolic",
+          "via": "横向比较",
+          "point": "再问优势为什么被当事人看成合理或自然，留意场域中的承认与误识。"
+        }
+      ],
+      "compare": "homans-blau"
+    },
+    {
+      "id": "body-power",
+      "title": "权力怎样进入身体和日常习惯？",
+      "steps": [
+        {
+          "chapter": "bourdieu",
+          "concept": "habitus",
+          "point": "社会历程和场域位置沉淀为可迁移的实践倾向。"
+        },
+        {
+          "chapter": "elias",
+          "concept": "genesis",
+          "via": "横向比较",
+          "point": "用长时段的依赖关系变化说明情绪与礼仪的自我约束。"
+        },
+        {
+          "chapter": "foucault",
+          "concept": "discipline",
+          "via": "横向比较",
+          "point": "分析特定机构的记录、检查和操练怎样持续塑造身体。"
+        }
+      ],
+      "compare": "bourdieu-elias"
+    },
+    {
+      "id": "late-modernity",
+      "title": "晚期现代为何让人同时要适应变动、提速和出众？",
+      "steps": [
+        {
+          "chapter": "bauman-liquid",
+          "concept": "individualization",
+          "point": "长期位置不再稳定，制度风险更多由个人处理。"
+        },
+        {
+          "chapter": "rosa",
+          "concept": "cycle",
+          "via": "横向比较",
+          "point": "个人还面对不断提高的行动速度与制度节奏。"
+        },
+        {
+          "chapter": "reckwitz",
+          "concept": "self-real",
+          "via": "横向比较",
+          "point": "在承认竞争中，还需要把自己展示成有价值、不可替代的个体。"
+        }
+      ],
+      "compare": "bauman-liquid-rosa"
+    },
+    {
+      "id": "social-science",
+      "title": "同一个社会事实，三种研究方法分别追问什么？",
+      "steps": [
+        {
+          "chapter": "garfinkel",
+          "concept": "account",
+          "point": "成员用什么现场方法，把它做成可被辨认的事实？"
+        },
+        {
+          "chapter": "blau",
+          "concept": "blau-science",
+          "via": "横向比较",
+          "point": "如何把结构条件写成能够用经验检验的命题？"
+        },
+        {
+          "chapter": "frankfurt",
+          "concept": "critical",
+          "via": "横向比较",
+          "point": "用来描述事实的分类工具怎样形成，维持了哪些既有关系？"
+        }
+      ],
+      "compare": "garfinkel-blau"
+    }
+  ]
+}

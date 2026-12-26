@@ -1,10 +1,11 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { CourseMap, mapUrl } from './CourseMap'
 import { chapters, chapterById, concepts, conceptById, conceptsFor, conceptPeers, comparisons, relations, relationsFor, topics, course, questions, kinds, type Concept, type Chapter } from './data'
 import './styles.css'
 
 const nav = [
-  ['/', '学期总览', '⌂'], ['/flow', '理论脉络', '⌘'], ['/concepts', '概念词典', '▤'],
+  ['/', '学期总览', '⌂'], ['/map', '全课程知识图谱', '⊞'], ['/flow', '理论脉络', '⌘'], ['/concepts', '概念词典', '▤'],
   ['/compare', '理论比较', '⇄'], ['/exam', '考试题库', '◇'], ['/cards', '背诵闪卡', '▱'],
 ]
 const levels = ['未学习', '已阅读', '模糊', '已掌握'] as const
@@ -54,9 +55,11 @@ const optionsFor = (options: readonly string[]): [string,string][] => [allOption
 const authors = [...new Set(chapters.flatMap(chapter => chapter.author.split(' · ')))]
 const schools = [...new Set(chapters.map(chapter => chapter.school))]
 
-function Timeline({ list }: { list: Chapter[] }) {
+function Timeline({ list, summaries = false }: { list: Chapter[]; summaries?: boolean }) {
   return <div className="timeline">{list.map(chapter => <Link key={chapter.id} to={chapterUrl(chapter.id)} className="timeline-row">
-    <time>{chapter.date}</time><div><strong>{chapter.title}</strong><small>{chapter.school}</small></div>
+    <time>{chapter.date}</time><div><strong>{chapter.title}</strong><small>{chapter.school}</small>
+      {summaries && <span className="timeline-idea">{chapter.summary}</span>}
+    </div>
     <span className="timeline-status">{course?.notes[chapter.id]?.status ?? chapter.author}</span><span className="arrow" aria-hidden="true">↗</span>
   </Link>)}</div>
 }
@@ -71,6 +74,10 @@ function Home({ study }: { study: Study }) {
       <div><strong>{learned}<small> / {concepts.length}</small></strong><span>已掌握概念</span><progress value={learned} max={concepts.length} aria-label="概念掌握进度"/></div>
       <Link to="/cards/weak"><strong>{weak}</strong><span>模糊概念 ↗</span></Link>
     </div>
+    <Link className="map-entry" to="/map">
+      <div><strong>全课程知识图谱</strong><span>从五条主线看各章的基本观点、分论点与概念，再沿跨章节串讲连接起来。</span></div>
+      <span aria-hidden="true">↗</span>
+    </Link>
     <div className="home-grid">
       <div><Section title="课程目录"><Timeline list={chapters}/></Section></div>
       <aside>
@@ -105,6 +112,7 @@ function ChapterPage({ chapter }: { chapter: Chapter }) {
   return <>
     <Header eyebrow={chapter.date + ' · ' + chapter.school} title={chapter.title} description={chapter.author + ' · ' + chapter.problem}/>
     <TopicLinks list={chapter.topics} />
+    <Link className="map-back" to={mapUrl(chapter.id)}>查看本章知识提纲 ↗</Link>
     <Tabs options={['速记','精讲','考试']} value={mode} onChange={setMode}/>
     <p className="chapter-summary">{chapter.summary}</p>
     {mode==='精讲' && <>
@@ -150,7 +158,7 @@ function Network({ edges, focus }: { edges: typeof relations; focus: string }) {
       {nodes.map(node=>{
         const {x,y}=positions[node.id]
         const label=node.title.length>10 ? node.title.slice(0,9)+'…' : node.title
-        return <a key={node.id} href={url(chapterUrl(node.id))} aria-label={node.title}><title>{node.title}</title>
+        return <a key={node.id} href={url(chapterUrl(node.id))} aria-label={node.title}><title>{node.title} · {node.summary}</title>
           <rect x={x-64} y={y-15} width="128" height="30" rx="6"/><text x={x} y={y} dominantBaseline="central" textAnchor="middle">{label}</text>
         </a>
       })}
@@ -166,12 +174,14 @@ function Flow({ preselected }: { preselected?: string }) {
   const edges = relations.filter(edge => (!topic || edge.topic===Number(topic)) && (!focus || edge.from===focus || edge.to===focus) && (!relationType || edge.type===relationType))
   return <>
     <Header eyebrow="全学期脉络" title="理论脉络" description="按大纲阅读，或按理论问题查看继承、批判与教学比较。" />
+    <Link to={focus ? mapUrl(focus) : '/map'} className="button">{focus ? '查看本章观点与概念 ↗' : '查看全课程知识图谱 ↗'}</Link>
     <Tabs options={['课程时间线','理论图谱']} value={mode} onChange={setMode}/>
     <div className="filters"><Select label="主题" value={topic} choices={topicChoices} onChange={setTopic}/>
       {mode==='理论图谱' && <><Select label="聚焦章节" value={focus} choices={chapterChoices} onChange={setFocus}/><Select label="关系类型" value={relationType} choices={optionsFor([...new Set(relations.map(edge=>edge.type))])} onChange={setRelationType}/></>}
     </div>
-    {mode==='课程时间线' ? <Timeline list={chapters.filter(chapter => !topic || chapter.topics.includes(Number(topic)))}/> :
+    {mode==='课程时间线' ? <Timeline summaries list={chapters.filter(chapter => !topic || chapter.topics.includes(Number(topic)))}/> :
       <><p className="muted">发展箭头由较早理论指向发展者；批判箭头由批判者指向批判对象。双向连接表示横向比较或共同对话资源。</p>
+      {focus && <p className="chapter-summary">{chapterById[focus].summary}</p>}
       {edges.length===0 && <p className="empty">当前筛选没有理论关系。</p>}
       {edges.length>0 && <Network edges={edges} focus={focus}/>}
       <div className="graph">{edges.map(edge => <article className="graph-edge" key={edge.from+edge.to}>
@@ -317,6 +327,7 @@ function Sources() {
 }
 type SearchResult = { to:string; title:string; meta:string; terms:string[] }
 const searchIndex: SearchResult[] = [
+  {to:'/map',title:'全课程知识图谱',meta:'全学期复习提纲',terms:['总体性','章节概括','基本观点','分论点','跨章节串讲']},
   ...chapters.map(ch=>({to:chapterUrl(ch.id),title:ch.title,meta:'章节 · '+ch.author,terms:[ch.school,ch.works,ch.problem,ch.bio,ch.background,ch.summary,ch.framework,ch.logic,ch.critique,course?.notes[ch.id]?.focus ?? '',course?.notes[ch.id]?.reflection ?? '']})),
   ...concepts.map(c=>({to:conceptUrl(c.id),title:c.name,meta:'概念 · '+c.en,terms:[c.definition,c.plain,c.example,c.keywords,c.distinction ?? '',chapterName(c.chapter)]})),
   ...topics.map((topic,i)=>({to:'/flow/'+i,title:topic,meta:'主题',terms:[]})),
@@ -358,6 +369,7 @@ function App() {
   switch(route) {
     case '': page=<Home study={study}/>;break
     case 'chapter': page=chapter && <ChapterPage key={id} chapter={chapter}/>;break
+    case 'map': page=(!id || chapter) && <CourseMap chapter={id} thread={new URLSearchParams(params).get('thread') ?? undefined}/>;break
     case 'flow': page=<Flow key={path} preselected={id}/>;break
     case 'concepts': page=<Glossary {...props}/>;break
     case 'concept': page=concept && <ConceptPage concept={concept} {...props}/>;break

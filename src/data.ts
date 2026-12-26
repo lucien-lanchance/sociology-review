@@ -3,6 +3,7 @@ import topics from '../content/graph/topics.json'
 import relations from '../content/graph/relations.json'
 import comparisons from '../content/comparisons/comparisons.json'
 import exercises from '../content/questions/exercises.json'
+import courseMap from '../content/graph/course-map.json'
 
 export interface Chapter {
   id: string; order: number; title: string; author: string; date: string; school: string
@@ -24,6 +25,9 @@ export const conceptById = Object.fromEntries(concepts.map(concept => [concept.i
 export const conceptsFor = (id: string) => concepts.filter(concept => concept.chapter === id)
 export const relationsFor = (id: string) => relations.filter(edge => edge.from === id || edge.to === id)
 export const conceptPeers = (concept: Concept) => conceptsFor(concept.chapter).filter(item => item.id !== concept.id)
+interface OutlinePoint { title: string; claim: string; concepts: string[] }
+export const outlines: Record<string, OutlinePoint[]> = courseMap.outlines
+export const { threads, paths: readingPaths } = courseMap
 export { topics, relations, comparisons }
 
 export const kinds = ['名词解释', '简答题', '综合论述题', '材料分析题']
