@@ -7,7 +7,10 @@
     "example": "地方咖啡馆被作为唯一体验展示和评价，普通饮品功能仍然存在。",
     "keywords": "独特性、赋值、社会评价",
     "chapter": "reckwitz",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "事物被社会反复讲述和承认为不可替代，独特性就成了实际可竞争的价值。",
+    "confusedWith": "universal",
+    "distinction": "普适逻辑依靠统一规则，独异逻辑把对象评价为不可替代；两者可共同组织一个平台。"
   },
   {
     "id": "universal",
@@ -17,7 +20,8 @@
     "example": "连锁服务按统一流程履行最低功能要求。",
     "keywords": "标准、程式、可替代",
     "chapter": "reckwitz",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "让不同地方、部门和人员遵循共同程序，便能以相近的方式相互替换。"
   },
   {
     "id": "culturalization",
@@ -27,7 +31,8 @@
     "example": "同一片街区经改造、传播与打卡成为有文化价值的地点。",
     "keywords": "价值、情感、可见",
     "chapter": "reckwitz",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "同一个地方可以因为故事、美感或道德标签被评价为值得去，使用功能没有因此消失。"
   },
   {
     "id": "hyper",
@@ -37,7 +42,8 @@
     "example": "跨地域混搭饮食文化与以血统界定谁有资格参与地方仪式。",
     "keywords": "开放组合、集体认同、边界",
     "chapter": "reckwitz",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "两种做文化的方式，一种重自由挑选和混搭，另一种重集体来历和边界维护。"
   },
   {
     "id": "three-class",
@@ -47,7 +53,8 @@
     "example": "同一城市内知识专业人士、传统职业家庭和不稳定劳动者经历不同。",
     "keywords": "生活方式、教育、两极分化",
     "chapter": "reckwitz",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "后工业转型把教育、收入稳定性和被认可的生活方式分配到不同的群体组合。"
   },
   {
     "id": "self-real",
@@ -57,6 +64,7 @@
     "example": "创作者既要真诚独特，也需持续证明作品受到量化认可。",
     "keywords": "自我表达、绩效、失落",
     "chapter": "reckwitz",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "晚现代既要求你按自己的方式生活，也要求别人认可你这样做取得了成功。"
   }
 ]

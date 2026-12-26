@@ -7,7 +7,10 @@
     "example": "研究失业率时，既验证数据，也追问何种人被分类排出统计和如何改变指标。",
     "keywords": "事实条件、反思、解放",
     "chapter": "frankfurt",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "研究规则和统计时，也追问谁选择了这些类别、哪些作法因此变得显得合理。",
+    "confusedWith": "blau-science",
+    "distinction": "一个追问理论及其事实的社会形成，一个强调命题的形式组织和经验检验。"
   },
   {
     "id": "instrumental",
@@ -17,7 +20,8 @@
     "example": "只按单位时间完成量考核照护，照护意义和关系被排除在评估外。",
     "keywords": "计算、效率、目的",
     "chapter": "frankfurt",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "擅长算出怎样到达终点，还需要追问终点本身是否值得到达。"
   },
   {
     "id": "industry",
@@ -27,7 +31,8 @@
     "example": "流媒体批量生产情节结构相似、仅改换外观的节目。",
     "keywords": "标准化、商品化、表面差异",
     "chapter": "frankfurt",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "你看见的是许多消费选择，但生产内容的公式、评价规则和利益安排可以非常相似。"
   },
   {
     "id": "one-dimensional",
@@ -37,7 +42,8 @@
     "example": "工作负担的争议只被导向购买新的效率工具。",
     "keywords": "整合、需求、否定性",
     "chapter": "frankfurt",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "如果大家只能在同一框架里想象如何改善生活，质疑框架本身的可能就会收缩。"
   },
   {
     "id": "praxis",
@@ -47,7 +53,8 @@
     "example": "调整对家务劳动的描述，使原被视为私人责任的问题进入制度讨论。",
     "keywords": "历史、反思、可改变",
     "chapter": "frankfurt",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "改变我们描述世界的方式，也能改变谁有资格解释问题以及人们觉得有哪些办法。"
   },
   {
     "id": "aesthetics",
@@ -57,6 +64,7 @@
     "example": "作品让速度和劳作本身变得陌生，从而暴露工作的社会条件。",
     "keywords": "物化、形式、可能性",
     "chapter": "frankfurt",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "艺术给日常经验一个意料之外的形式，使原本被接受的处境能够重新引起疑问。"
   }
 ]

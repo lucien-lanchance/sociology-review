@@ -7,10 +7,12 @@ import exercises from '../content/questions/exercises.json'
 export interface Chapter {
   id: string; order: number; title: string; author: string; date: string; school: string
   works: string; problem: string; background: string; framework: string; critique: string; topics: number[]
+  bio: string; summary: string; logic: string
 }
 export interface Concept {
   id: string; chapter: string; name: string; en: string; definition: string
   example: string; keywords: string; priority: string
+  plain: string; confusedWith?: string; distinction?: string
 }
 interface Note { status: string; refs: string[]; focus: string; reflection: string }
 interface Course { sources: Record<string, string>; notes: Record<string, Note>; conceptRefs: Record<string, string[]>; exam: string; uncertain: string }

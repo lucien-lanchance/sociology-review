@@ -7,7 +7,8 @@
     "example": "两位同在高校学习的人，对家人期望与校内规则的经验可能不同。",
     "keywords": "出身、迁移、资本",
     "chapter": "eribon",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "同样站在今天这一点，两个人可以从不同方向走过来，并对当前位置有不同理解。"
   },
   {
     "id": "shame",
@@ -17,7 +18,8 @@
     "example": "进入精英教育的人避免在同学面前谈家人的职业。",
     "keywords": "出身、评价、情感",
     "chapter": "eribon",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "外界对某种出身的贬低被带入对自己的评价，个人于是想隐去那段经历。"
   },
   {
     "id": "socioanalysis",
@@ -27,6 +29,7 @@
     "example": "将离家经历与教育、工作迁移及性身份经历并置阅读。",
     "keywords": "自我叙事、制度、关系",
     "chapter": "eribon",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "把‘我自己为什么这样’和‘在什么家庭、学校和制度处境里我变成这样’放在一起问。"
   }
 ]

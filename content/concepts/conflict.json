@@ -7,7 +7,8 @@
     "example": "开放申诉让宿舍矛盾进入协商，积累到打击基本信任时则可能瓦解合作。",
     "keywords": "边界、表达、调整",
     "chapter": "conflict",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "有时提出异议能使大家重新合作，有时它会破坏合作。要先确认争议碰到的是日常安排还是共同体的底线。"
   },
   {
     "id": "realistic",
@@ -17,7 +18,8 @@
     "example": "就评分规则提出申诉与把积累的挫败向替罪者发泄。",
     "keywords": "目标、紧张、对象",
     "chapter": "conflict",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "可以区分冲突是为改变一项安排，还是主要要找个对象宣泄紧张。"
   },
   {
     "id": "authority",
@@ -27,7 +29,8 @@
     "example": "有任免权的管理层和接受安排的雇员拥有不同结构位置。",
     "keywords": "职位、权威、强制",
     "chapter": "conflict",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "看谁在什么位置上能发令，谁在同一组织里被期待服从。"
   },
   {
     "id": "quasi",
@@ -37,6 +40,7 @@
     "example": "临时工从共同面临排班问题到成立代表小组并提出诉求。",
     "keywords": "潜在利益、组织、显性",
     "chapter": "conflict",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "处境相同的人先有类似的利益，彼此联系并提出公开诉求之后才成为实际团体。"
   }
 ]

@@ -7,7 +7,8 @@
     "example": "城市更新若先把不同生活方式定义为秩序障碍，后续管理就可能忽略人的需要。",
     "keywords": "规划、分类、排除",
     "chapter": "bauman-modern",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "治理者先画一张理想花园的图，再按图移栽或清除眼下人群。"
   },
   {
     "id": "stranger",
@@ -17,7 +18,8 @@
     "example": "长期同住的小区成员仍被看作永远的外来者。",
     "keywords": "空间邻近、社会距离、分类",
     "chapter": "bauman-modern",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "有人与我们共享街道和制度，却仍被置于‘我们’之外，这个反差最容易暴露分类规则。"
   },
   {
     "id": "adiaphora",
@@ -27,6 +29,7 @@
     "example": "几个岗位各自只核对表格，没人负责审视规则对被拒申请人的影响。",
     "keywords": "责任分割、技术化、距离",
     "chapter": "bauman-modern",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "每个人只看自己有没有按章完成一步，链条最后对人的影响反而没人判断。"
   }
 ]

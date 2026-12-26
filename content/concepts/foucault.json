@@ -7,7 +7,8 @@
     "example": "训练规章把动作拆解，逐项记录后按照标准纠正。",
     "keywords": "身体、训练、检查",
     "chapter": "foucault",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "持续记录、检查和纠正，让人把外部标准慢慢用在自己的身体和动作上。"
   },
   {
     "id": "panopticon",
@@ -17,7 +18,10 @@
     "example": "持续可能被抽查的工作记录让成员主动调节报告方式。",
     "keywords": "可见性、不可确认、内化监视",
     "chapter": "foucault",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "你一直有可能被看见，却确认不了究竟何时有人看，于是自己按被看见的要求行事。",
+    "confusedWith": "discipline",
+    "distinction": "规训包含多种控制身体的技术。全景敞视用观察可见性的特殊组织体现其中一种机制。"
   },
   {
     "id": "genealogy",
@@ -27,7 +31,8 @@
     "example": "先问哪些说法曾能被承认为医学知识，再问医院制度和分类实践怎样参与形成它。",
     "keywords": "话语规则、发生、偶然",
     "chapter": "foucault",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "先为‘当时什么能被当作知识’画范围，再追查使范围形成的是哪些历史实践。"
   },
   {
     "id": "biopower",
@@ -37,7 +42,8 @@
     "example": "人口死亡率与患病率的统计被用于调整公共卫生政策。",
     "keywords": "身体、人口、调节",
     "chapter": "foucault",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "生命成为治理对象，制度既能训练单个人，也能以出生率或患病率等方式调节人口。"
   },
   {
     "id": "governmentality",
@@ -47,7 +53,8 @@
     "example": "个人根据风险评级调整自我管理，制度同时塑造可供选择的路径。",
     "keywords": "引导行动、知识、主体",
     "chapter": "foucault",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "权力可以重写选项和评价条件，使人沿某些路径主动管自己。"
   },
   {
     "id": "subjectivation",
@@ -57,6 +64,7 @@
     "example": "用规训式考核反省自身，或经重新审视标准改变其评价方式。",
     "keywords": "主体、真理、自我关系",
     "chapter": "foucault",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "个体如何被界定为某种人，以及自己如何沿着或重新安排这些标准生活。"
   }
 ]

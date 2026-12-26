@@ -7,7 +7,8 @@
     "example": "使用会议程序让讨论得以开展，也不断把该程序确认为常规。",
     "keywords": "规则、资源、媒介与结果",
     "chapter": "giddens",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "规则在你做事前已经可用，大家用同样方式做事又让规则继续有效。"
   },
   {
     "id": "practical",
@@ -17,7 +18,8 @@
     "example": "骑车者能避开行人却未必能即时说清身体怎么调节。",
     "keywords": "会做、常规、默会",
     "chapter": "giddens",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "能在现场熟练把事情做完，未必能在事前完整说明每一步依靠什么判断。"
   },
   {
     "id": "disembedding",
@@ -27,6 +29,7 @@
     "example": "通过统一支付或专业认证与从未见过的人交换。",
     "keywords": "时空延展、专家系统、信任",
     "chapter": "giddens",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "即使不认识对方，也能借同一标准、支付系统或专业担保组织跨地域交往。"
   }
 ]

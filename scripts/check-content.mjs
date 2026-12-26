@@ -18,9 +18,13 @@ unique(chapters, 'order')
 assert.equal(chapters.length, 20)
 for (const chapter of chapters) {
   assert(chapter.topics.every(topic => topics[topic]))
+  assert(chapter.bio && chapter.summary && chapter.logic)
   assert(concepts.some(item => item.chapter === chapter.id))
 }
-for (const { chapter, definition, example, en } of concepts) assert(chapterIds.has(chapter) && definition && example && en)
+for (const { chapter, definition, plain, example, en, confusedWith, distinction } of concepts) {
+  assert(chapterIds.has(chapter) && definition && plain && example && en)
+  if (confusedWith) assert(conceptIds.has(confusedWith) && distinction)
+}
 for (const { from, to, topic, claim } of edges) assert(chapterIds.has(from) && chapterIds.has(to) && topics[topic] && claim)
 for (const entry of comparisons) assert(entry.chapters.every(id => chapterIds.has(id)) && entry.answer && entry.example)
 for (const entry of exercises) assert(entry.concepts.every(id => conceptIds.has(id)) && entry.answer && entry.logic)

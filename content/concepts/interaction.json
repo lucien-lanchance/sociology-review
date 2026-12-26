@@ -7,7 +7,8 @@
     "example": "队员喊出共同理解的战术口令，自己也据此调整站位。",
     "keywords": "姿态、共同反应、预期",
     "chapter": "interaction",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "发出信号的人也懂这个信号对别人意味着什么，因此可以预先配合。"
   },
   {
     "id": "me-i",
@@ -17,7 +18,8 @@
     "example": "知道同学期待自己遵守讨论礼仪，仍可能即兴提出出乎意料的异议。",
     "keywords": "他人态度、回应、自我",
     "chapter": "interaction",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "客我让你知道他人可能怎么看你，主我让你对此作出未完全确定的回应。"
   },
   {
     "id": "other",
@@ -27,7 +29,8 @@
     "example": "球员不仅模仿一个队友，还理解比赛中所有位置的规则关联。",
     "keywords": "共同体、有组织规则、比赛",
     "chapter": "interaction",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "你抬头看到的既有一组具体同学，也有今天全班都应理解的规则和期待。"
   },
   {
     "id": "blumer",
@@ -37,6 +40,7 @@
     "example": "相同的教室沉默可在后续讨论中从冷淡改读为认真思考。",
     "keywords": "意义、互动、解释",
     "chapter": "interaction",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "意义从交往里来，也会被新经验重新解释；行动者正是依据这些变动的理解做事。"
   }
 ]

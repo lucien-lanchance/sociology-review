@@ -7,7 +7,8 @@
     "example": "讨论发言得到赞许后，成员在同类会上更愿再次分享。",
     "keywords": "报酬反复、相似线索、重现",
     "chapter": "homans",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "上次在相似场面做某件事得到了回报，下次就更愿意再做一次。"
   },
   {
     "id": "satiation",
@@ -17,7 +18,8 @@
     "example": "连续多次得到同一种徽章，下一枚的激励作用下降。",
     "keywords": "近期、重复、边际价值",
     "chapter": "homans",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "第一回的奖励可能很诱人，短期重复多次后，再给同样奖励通常没有那么吸引人。"
   },
   {
     "id": "homans-rational",
@@ -27,6 +29,7 @@
     "example": "在同一小时内权衡有把握的小任务和更高回报却不确定的任务。",
     "keywords": "备选、价值、概率",
     "chapter": "homans",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "预期回报同时看值多少和有多大把握，不能只比标价。"
   }
 ]

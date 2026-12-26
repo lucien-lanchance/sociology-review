@@ -7,7 +7,8 @@
     "example": "球赛中的配合格局只有放在两队持续相互调节中才可理解。",
     "keywords": "相互依赖、过程、权力平衡",
     "chapter": "elias",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "关系像一场不断变化的球赛，参与者每一步都取决于其他人如何走。"
   },
   {
     "id": "genesis",
@@ -17,7 +18,8 @@
     "example": "宫廷礼仪、身份竞争与个体羞耻门槛联动。",
     "keywords": "国家形成、自控、长程",
     "chapter": "elias",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "长时期的制度变化改变了彼此依赖，人的动作、情绪和预见方式也随之改写。"
   },
   {
     "id": "involvement",
@@ -27,7 +29,8 @@
     "example": "研究群体冲突时既理解成员恐惧，也用长时段资料检验其解释。",
     "keywords": "卷入、距离、知识生成",
     "chapter": "elias",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "你能从参与经验中看到什么，也能通过与情绪拉开距离校正什么，两步都重要。"
   },
   {
     "id": "time-social",
@@ -37,6 +40,7 @@
     "example": "课程表把不同人的作息和活动排布到共享时间规范中。",
     "keywords": "协调、参照、习得",
     "chapter": "elias",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "时钟之所以能够统一行动，是因为人们借共同的尺度安排事务，后来把这要求变成习惯。"
   }
 ]

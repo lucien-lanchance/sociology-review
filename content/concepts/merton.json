@@ -7,7 +7,10 @@
     "example": "迎新活动公开用于传递流程信息，也可能建立长期互助网络。",
     "keywords": "后果、意图、认知",
     "chapter": "merton",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "先看实际发生的好处，再问参与者当时是否期待并认识到这项好处。",
+    "confusedWith": "dysfunction",
+    "distinction": "显功能和潜功能区分后果是否被意图并认识，反功能区分后果对什么单位有损害。"
   },
   {
     "id": "dysfunction",
@@ -17,7 +20,8 @@
     "example": "集体签到可能压缩实验时间，分散签到也能核对参与情况。",
     "keywords": "对象、净效应、可替代",
     "chapter": "merton",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "同一个安排可能给组织带来问题，而能完成原任务的制度通常还有其他选项。"
   },
   {
     "id": "middle",
@@ -27,6 +31,7 @@
     "example": "用地位参照解释特定群体的满意度落差，再以调查检验适用条件。",
     "keywords": "限定范围、机制、检验",
     "chapter": "merton",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "选一个说得清楚、查得到证据的机制，在明确条件下验证它能解释哪些类似现象。"
   }
 ]

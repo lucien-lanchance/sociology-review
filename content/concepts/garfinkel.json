@@ -7,7 +7,10 @@
     "example": "实验室说‘按上次那个口径’，查到文档后仍须知道适用批次。",
     "keywords": "情境依赖、索引链、实践理性",
     "chapter": "garfinkel",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "把话解释得更详细之后，解释仍然需要背景。日常行动恰恰靠参与者能补上这些背景才顺利。",
+    "confusedWith": "account",
+    "distinction": "索引性解释为何需要背景，可说明性解释成员如何让行动在这个背景中可识别。"
   },
   {
     "id": "account",
@@ -17,7 +20,8 @@
     "example": "会议记录把若干交流确立为有效表决，由此让决定成为可追认的制度事实。",
     "keywords": "可识别、说明、共同构成",
     "chapter": "garfinkel",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "办事过程经过各方识别和记录，才在现场成为一件能被他人认出来、之后也能追认的事。"
   },
   {
     "id": "breach",
@@ -27,7 +31,8 @@
     "example": "熟悉的同伴突然要求逐字澄清每一句寒暄，谈话者会尝试恢复情境定义。",
     "keywords": "背景期待、扰动、修复",
     "chapter": "garfinkel",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "当熟悉的互动被轻微打乱时，人们怎样补救，最能暴露之前默默共享的前提。"
   },
   {
     "id": "judgment",
@@ -37,7 +42,8 @@
     "example": "请假条例相同，各单位仍需判断在线代签在何种情境下有效。",
     "keywords": "判断能力、权宜成就、秩序",
     "chapter": "garfinkel",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "规则摆在那里，也得有人判定眼下发生的事算不算规则所说的情况。"
   },
   {
     "id": "local-cohort",
@@ -47,6 +53,7 @@
     "example": "档案员与来访者通过审核和更正处理共同生产‘有效材料’。",
     "keywords": "局部实践、成员资格、组织",
     "chapter": "garfinkel",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "同场参与者依赖各自擅长的操作，共同把事情做成在这个场景里具有规定效力的行动。"
   }
 ]

@@ -7,7 +7,8 @@
     "example": "学术场域中学科同行的声誉与市场人气不完全等价。",
     "keywords": "位置、赌注、相对自主",
     "chapter": "bourdieu",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "同一份资源在不同圈子里不一样值钱，先看这里的人为何竞争、谁有权评价。"
   },
   {
     "id": "habitus",
@@ -17,7 +18,10 @@
     "example": "长期参与辩论的人在陌生讨论中也习惯追问前提。",
     "keywords": "身体化、倾向、生成",
     "chapter": "bourdieu",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "过去的生活把某些判断练到近乎本能，新环境里这些倾向仍影响你觉得什么合适。",
+    "confusedWith": "practical",
+    "distinction": "惯习强调倾向形成的社会历程，实践意识强调行动者掌握而不总能明说的知识。"
   },
   {
     "id": "capital",
@@ -27,7 +31,8 @@
     "example": "家庭资源可投入训练并经由证书转成制度化文化资本。",
     "keywords": "资源、转换、承认",
     "chapter": "bourdieu",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "资源可以积累、转换，但能否发挥效力要看具体环境认不认可。"
   },
   {
     "id": "distinction",
@@ -37,7 +42,8 @@
     "example": "以自然且高雅的口吻评价音乐，可能映射长期教育机会。",
     "keywords": "品味、分类者、社会空间",
     "chapter": "bourdieu",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "说‘我喜欢这个’的同时，往往也在表明自己离哪一群人的生活方式更近。"
   },
   {
     "id": "symbolic",
@@ -47,7 +53,10 @@
     "example": "只把某阶层的表达风格视作‘天生有能力’，让差异被合理化。",
     "keywords": "承认、误识、分类",
     "chapter": "bourdieu",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "当评价规则本身被视为天经地义，吃亏的人也可能把差距理解成个人能力问题。",
+    "confusedWith": "discipline",
+    "distinction": "符号暴力关注承认和误识，规训关注身体塑造的具体观察、操练与检查。"
   },
   {
     "id": "scholastic",
@@ -57,7 +66,8 @@
     "example": "将球员瞬间作出的惯常调整解释为随时在求解完整模型。",
     "keywords": "研究者位置、实践感、反思",
     "chapter": "bourdieu",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "研究者可以慢慢列模型，在场的人未必有这个时间或使用同一种推理方式。"
   },
   {
     "id": "reflexivity",
@@ -67,6 +77,7 @@
     "example": "调查教育时说明抽样方式与研究者的学校经历怎样影响问题设置。",
     "keywords": "对象化、位置、知识条件",
     "chapter": "bourdieu",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "研究者把自己也纳入考察，说明所处的位置怎样影响看见的问题和证据。"
   }
 ]

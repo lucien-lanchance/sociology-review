@@ -7,7 +7,8 @@
     "example": "毕业离开熟悉社群后，既有身份突然不能指导新生活。",
     "keywords": "位置、归属、选择",
     "chapter": "bauman-culture",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "当旧位置不再给你一个明确答案，你必须重新决定自己和哪些人、哪些制度发生关系。"
   },
   {
     "id": "poetic",
@@ -17,7 +18,8 @@
     "example": "通过虚构故事想象被当作个人无能的处境如何由分工制度造成。",
     "keywords": "陌生化、想象、可能性",
     "chapter": "bauman-culture",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "像阅读一部好小说那样，多问一种可能：同一个人的处境换一套组织方式会变成什么样？"
   },
   {
     "id": "culture",
@@ -27,6 +29,7 @@
     "example": "社团成员不断用新的方式解释旧礼俗，使礼俗延续又发生变化。",
     "keywords": "创造、约束、双向",
     "chapter": "bauman-culture",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "约定俗成的做法是人做出来的，又使下一批人更倾向于用同样的方法做事。"
   }
 ]

@@ -43,7 +43,7 @@ function ConceptLinks({ ids }: { ids: string[] }) {
   return <div className="chips">{ids.map(id => <Link className="chip" key={id} to={conceptUrl(id)}>{conceptById[id]?.name}</Link>)}</div>
 }
 function Select({ label, value, choices, onChange }: { label: string; value: string; choices: [string,string][]; onChange: (s:string)=>void }) {
-  return <label className="select-label">{label}<select value={value} onChange={event => onChange(event.target.value)}>
+  return <label className="select-label">{label}<select aria-label={label} value={value} onChange={event => onChange(event.target.value)}>
     {choices.map(([id,title]) => <option value={id} key={id}>{title}</option>)}
   </select></label>
 }
@@ -106,14 +106,15 @@ function ChapterPage({ chapter }: { chapter: Chapter }) {
     <Header eyebrow={chapter.date + ' · ' + chapter.school} title={chapter.title} description={chapter.author + ' · ' + chapter.problem}/>
     <TopicLinks list={chapter.topics} />
     <Tabs options={['速记','精讲','考试']} value={mode} onChange={setMode}/>
+    <p className="chapter-summary">{chapter.summary}</p>
     {mode==='精讲' && <>
-      <Section title="思想背景与主要著作"><p>{chapter.background}</p><p className="muted">{chapter.works}</p></Section>
-      <Section title="理论框架"><p>{chapter.framework}</p></Section>
+      <Section title="人物、思想背景与主要著作"><p>{chapter.bio}</p><p>{chapter.background}</p><p className="muted">{chapter.works}</p></Section>
+      <Section title="理论框架"><p>{chapter.framework}</p><p>{chapter.logic}</p></Section>
       <Section title="核心概念">{list.map(concept=><article className="reading-concept" key={concept.id}><h3><Link to={conceptUrl(concept.id)}>{concept.name}</Link></h3><small>{concept.en}</small><p>{concept.definition}</p><p className="muted">例：{concept.example}</p></article>)}</Section>
       {note && <Section title="课程导读与课堂线索"><p>{note.focus}</p><details><summary>展开方法论与答题反思</summary><p>{note.reflection}</p></details></Section>}
       <Section title="贡献、边界与争议"><p>{chapter.critique}</p></Section>
     </>}
-    {mode==='速记' && <Section title="从问题到概念"><p>{chapter.framework.split('。')[0]}。</p><div className="quick-list">{list.map(concept=><p key={concept.id}><Link to={conceptUrl(concept.id)}>{concept.name}</Link> {concept.keywords}</p>)}</div></Section>}
+    {mode==='速记' && <Section title="从问题到概念"><p>{chapter.logic}</p><div className="quick-list">{list.map(concept=><p key={concept.id}><Link to={conceptUrl(concept.id)}>{concept.name}</Link> {concept.keywords}</p>)}</div></Section>}
     {mode==='考试' && <><Section title="简答框架"><p>{chapter.problem}</p><p>{chapter.framework}</p><p>{note?.reflection ?? chapter.critique}</p></Section>
       <Section title="名词解释">{list.map(concept=><article className="reading-concept" key={concept.id}><h3>{concept.name}</h3><p>{concept.definition}</p></article>)}</Section>
       <Link to="/exam" className="button primary">进入模拟题库</Link></>}
@@ -211,7 +212,7 @@ function LevelButtons({ id, study, save }: StudyProps & { id: string }) {
 function Glossary({ study, save }: StudyProps) {
   const [filter,setFilter] = useState(emptyFilters)
   const [query,setQuery] = useState('')
-  const list = concepts.filter(concept => matches(concept,filter) && includes(query,[concept.name,concept.en,concept.definition,concept.example,concept.keywords,chapterName(concept.chapter)]))
+  const list = concepts.filter(concept => matches(concept,filter) && includes(query,[concept.name,concept.en,concept.definition,concept.plain,concept.example,concept.keywords,chapterName(concept.chapter)]))
   return <>
     <Header eyebrow="检索与复习" title="概念词典" description="优先级依据理论位置及课件篇幅整理。"/>
     <label className="search-label">词典搜索<input type="search" value={query} onChange={event=>setQuery(event.target.value)} placeholder="概念名、英文或定义"/></label>
@@ -232,8 +233,10 @@ function ConceptPage({ concept, study, save }: StudyProps & { concept: Concept }
     <Header eyebrow={concept.priority + ' · ' + chapter.school} title={concept.name} description={concept.en}/>
     <Link to={chapterUrl(chapter.id)}>{chapter.title} ↗</Link><TopicLinks list={chapter.topics}/>
     <Section title="学术定义"><p>{concept.definition}</p></Section>
-    <Section title="怎么理解"><p>{concept.example}</p><p className="muted">速记 · {concept.keywords}</p></Section>
-    <Section title="关联与辨析">{peers.map(item=><div className="reading-concept" key={item.id}><Link to={conceptUrl(item.id)}>{item.name}</Link><p>{item.definition}</p></div>)}
+    <Section title="怎么理解"><p>{concept.plain}</p><p>例：{concept.example}</p><p className="muted">速记 · {concept.keywords}</p></Section>
+    <Section title="关联与辨析">{concept.confusedWith && <div className="reading-concept">
+      <Link to={conceptUrl(concept.confusedWith)}>辨析 · {conceptById[concept.confusedWith].name}</Link><p>{concept.distinction}</p>
+    </div>}{peers.filter(item=>item.id!==concept.confusedWith).map(item=><div className="reading-concept" key={item.id}><Link to={conceptUrl(item.id)}>{item.name}</Link><p>{item.definition}</p></div>)}
       <div className="chips">{relationsFor(chapter.id).map(edge => {
         const id=edge.from===chapter.id ? edge.to : edge.from
         return <Link key={edge.from+edge.to} className="chip" to={chapterUrl(id)}>{chapterName(id)}</Link>
@@ -314,8 +317,8 @@ function Sources() {
 }
 type SearchResult = { to:string; title:string; meta:string; terms:string[] }
 const searchIndex: SearchResult[] = [
-  ...chapters.map(ch=>({to:chapterUrl(ch.id),title:ch.title,meta:'章节 · '+ch.author,terms:[ch.school,ch.works,ch.problem,ch.background,ch.framework,ch.critique,course?.notes[ch.id]?.focus ?? '',course?.notes[ch.id]?.reflection ?? '']})),
-  ...concepts.map(c=>({to:conceptUrl(c.id),title:c.name,meta:'概念 · '+c.en,terms:[c.definition,c.example,c.keywords,chapterName(c.chapter)]})),
+  ...chapters.map(ch=>({to:chapterUrl(ch.id),title:ch.title,meta:'章节 · '+ch.author,terms:[ch.school,ch.works,ch.problem,ch.bio,ch.background,ch.summary,ch.framework,ch.logic,ch.critique,course?.notes[ch.id]?.focus ?? '',course?.notes[ch.id]?.reflection ?? '']})),
+  ...concepts.map(c=>({to:conceptUrl(c.id),title:c.name,meta:'概念 · '+c.en,terms:[c.definition,c.plain,c.example,c.keywords,c.distinction ?? '',chapterName(c.chapter)]})),
   ...topics.map((topic,i)=>({to:'/flow/'+i,title:topic,meta:'主题',terms:[]})),
   ...comparisons.map(c=>({to:'/compare/'+c.id,title:('title' in c && c.title) || c.chapters.map(chapterName).join(' × '),meta:'理论比较',terms:[c.problem,c.left,c.right,c.example]})),
 ]

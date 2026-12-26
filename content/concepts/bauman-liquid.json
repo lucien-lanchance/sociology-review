@@ -7,7 +7,10 @@
     "example": "旧单位制长期职业轨迹转向需要反复更新项目和资历的环境。",
     "keywords": "不稳定、个体化、脱嵌",
     "chapter": "bauman-liquid",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "用于安排行动的制度形状变得难以长期保持，个人常得重做工作和生活计划。",
+    "confusedWith": "acceleration",
+    "distinction": "液态性侧重关系及制度的持久性，加速侧重进程、变迁和行动节奏的速率。"
   },
   {
     "id": "individualization",
@@ -17,7 +20,8 @@
     "example": "结构性就业困难被改写为个人没有持续提升竞争力。",
     "keywords": "责任转移、制度风险、轨迹",
     "chapter": "bauman-liquid",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "当制度来不及提供稳定安排，社会仍要求个人自己想办法承担后果。"
   },
   {
     "id": "consumer",
@@ -27,6 +31,7 @@
     "example": "城市活动大多需要持续付费，低资源者更难被看到为公共生活参与者。",
     "keywords": "消费标准、排斥、参与",
     "chapter": "bauman-liquid",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "社会以‘能不能参加消费’为归属标准时，资源不足就会转化为参与不足。"
   }
 ]

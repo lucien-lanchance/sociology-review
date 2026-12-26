@@ -7,7 +7,10 @@
     "example": "社区组织公开发文、讨论预算，并要求行政部门回应。",
     "keywords": "公众、公开讨论、公共意见",
     "chapter": "habermas",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "私人走出各自家庭，用公开交流把公共事务变成能被质疑和讨论的对象。",
+    "confusedWith": "communicative",
+    "distinction": "公共领域是一类历史交往空间，沟通行动是可用于分析不同场景的行动方式。"
   },
   {
     "id": "communicative",
@@ -17,7 +20,8 @@
     "example": "项目组说明决策理由并对反例作公开回应。",
     "keywords": "理解、理由、协调",
     "chapter": "habermas",
-    "priority": "核心"
+    "priority": "核心",
+    "plain": "争取对方听懂并同意你的理由，和用奖金或命令让对方照做，是不同的协调机制。"
   },
   {
     "id": "validity",
@@ -27,7 +31,8 @@
     "example": "‘我会公平分组’可分别追问证据、规则正当和承诺真诚。",
     "keywords": "真实、正当、真诚",
     "chapter": "habermas",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "讨论同一句话可以分别问：符合事实吗、提的规则公平吗、说话者当真这么想吗？"
   },
   {
     "id": "colonization",
@@ -37,7 +42,8 @@
     "example": "对互助行为只付赏金，逐渐改变活动基于承诺运作的方式。",
     "keywords": "系统媒介、侵入、象征再生产",
     "chapter": "habermas",
-    "priority": "进阶"
+    "priority": "核心",
+    "plain": "一件原需大家协商并共同理解的事，逐渐由评分、收费或行政指令来决定。"
   },
   {
     "id": "interests",
@@ -47,6 +53,7 @@
     "example": "同看考试制度，可研究测量、理解参与者意义、揭示使规则显得自然的支配。",
     "keywords": "技术、实践、解放",
     "chapter": "habermas",
-    "priority": "进阶"
+    "priority": "进阶",
+    "plain": "研究同一件事既可以为了控制过程，也可以为了相互理解，还可以为了揭示某种受束缚的处境。"
   }
 ]
