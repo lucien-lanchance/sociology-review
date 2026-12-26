@@ -4,6 +4,8 @@ import relations from '../content/graph/relations.json'
 import comparisons from '../content/comparisons/comparisons.json'
 import exercises from '../content/questions/exercises.json'
 import courseMap from '../content/graph/course-map.json'
+import pastExamData from '../content/questions/past-exams.json'
+import examPredictions from '../content/questions/exam-predictions.json'
 
 export interface Chapter {
   id: string; order: number; title: string; author: string; date: string; school: string
@@ -29,6 +31,16 @@ interface OutlinePoint { title: string; claim: string; concepts: string[] }
 export const outlines: Record<string, OutlinePoint[]> = courseMap.outlines
 export const { threads, paths: readingPaths } = courseMap
 export { topics, relations, comparisons }
+
+interface WrittenAnswer { answer: string[]; logic: string; concepts: string[] }
+interface PastItemBase { id: string; number: string; title: string; prompt: string; points?: number }
+type PastItem = PastItemBase & (WrittenAnswer | { note: string })
+interface PastExam { year: string; title: string; source: string; format: string; items: PastItem[] }
+export const pastExams: PastExam[] = pastExamData
+export const pastExamItems = Object.fromEntries(pastExams.flatMap(exam =>
+  exam.items.map(item => [item.id, { year: exam.year, number: item.number, title: item.title }])
+))
+export { examPredictions }
 
 export const kinds = ['名词解释', '简答题', '综合论述题', '材料分析题']
 export interface Question {

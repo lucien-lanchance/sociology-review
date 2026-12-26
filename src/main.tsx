@@ -1,12 +1,12 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { CourseMap, mapUrl } from './CourseMap'
-import { chapters, chapterById, concepts, conceptById, conceptsFor, conceptPeers, comparisons, relations, relationsFor, topics, course, questions, kinds, type Concept, type Chapter } from './data'
+import { chapters, chapterById, concepts, conceptById, conceptsFor, conceptPeers, comparisons, relations, relationsFor, topics, course, questions, kinds, pastExams, pastExamItems, examPredictions, type Concept, type Chapter } from './data'
 import './styles.css'
 
 const nav = [
   ['/', '学期总览', '⌂'], ['/map', '全课程知识图谱', '⊞'], ['/flow', '理论脉络', '⌘'], ['/concepts', '概念词典', '▤'],
-  ['/compare', '理论比较', '⇄'], ['/exam', '考试题库', '◇'], ['/cards', '背诵闪卡', '▱'],
+  ['/compare', '理论比较', '⇄'], ['/exam', '考试题库', '◇'], ['/past-exams', '往年题与预测', '▧'], ['/cards', '背诵闪卡', '▱'],
 ]
 const levels = ['未学习', '已阅读', '模糊', '已掌握'] as const
 type Level = typeof levels[number]
@@ -278,16 +278,82 @@ function Exam({ study, save }: StudyProps) {
   const list = questions.filter(q=>q.kind===kind && (!favorites || study.stars[q.id]) && (!ch || q.concepts.some(id=>conceptById[id]?.chapter===ch)))
   return <>
     <Header eyebrow="检验掌握程度" title="考试题库" description={course?.exam ?? '包括名词解释、简答、论述和材料分析。所有题目均为模拟练习。'}/>
+    <Link to="/past-exams" className="button">查看往年题与 2026 预测 ↗</Link>
     <Tabs options={kinds} value={kind} onChange={setKind}/>
     <div className="filters"><Select label="章节" value={ch} choices={chapterChoices} onChange={setCh}/><label className="check"><input type="checkbox" checked={favorites} onChange={event=>setFavorites(event.target.checked)}/>只看收藏</label></div>
     <div className="question-list">{list.map(q=><article key={q.id}>
       <div className="card-meta"><span>模拟练习 · {q.kind}</span><Star id={q.id} study={study} save={save}/></div>
       <h2>{q.prompt}</h2>
       <details><summary>展开参考答案</summary>{q.answer.split('\n').map((line,i)=><p key={i}>{line}</p>)}<h3>答题逻辑</h3><p>{q.logic}</p><ConceptLinks ids={q.concepts}/>
-        <Select label="自我评估" value={study.scores[q.id] ?? ''} choices={optionsFor(['需重做','部分掌握','可独立作答']).map(([id,value])=>[id,id ? value : '未评估'])} onChange={value=>save(old=>({...old,scores:{...old.scores,[q.id]:value}}))}/>
+        <AnswerAssessment id={q.id} study={study} save={save}/>
       </details>
     </article>)}</div>
     {list.length===0 && <p className="empty">当前没有符合条件的练习。</p>}
+  </>
+}
+
+const assessmentChoices: [string,string][] = [['','未评估'], ...['需重做','部分掌握','可独立作答'].map(value=>[value,value] as [string,string])]
+function AnswerAssessment({ id, study, save }: StudyProps & { id: string }) {
+  return <Select label="自我评估" value={study.scores[id] ?? ''} choices={assessmentChoices}
+    onChange={value=>save(old=>({...old,scores:{...old.scores,[id]:value}}))}/>
+}
+
+function WrittenReview({ id, title, label, prompt, answer, logic, concepts, study, save, evidence }: StudyProps & {
+  id: string; title: string; label: string; prompt: string; answer: string[]; logic: string; concepts: string[]; evidence?: ReactNode
+}) {
+  return <article id={'exam-' + id} className="past-question" tabIndex={-1}>
+    <div className="card-meta"><span>{label}</span><Star id={id} study={study} save={save}/></div>
+    <h2>{title}</h2><p>{prompt}</p>
+    {evidence}
+    <details><summary>展开参考答案</summary>
+      {answer.map((paragraph,i)=><p key={i}>{paragraph}</p>)}
+      <h3>答题思路</h3><p>{logic}</p><ConceptLinks ids={concepts}/>
+      <AnswerAssessment id={id} study={study} save={save}/>
+    </details>
+  </article>
+}
+
+function PastExams({ year, focus, study, save }: StudyProps & { year: string; focus?: string }) {
+  const selected = pastExams.find(exam=>exam.year===year)
+  const [favorites,setFavorites] = useState(false)
+  useEffect(()=>{
+    if (!focus) return
+    const item = document.getElementById('exam-' + focus)
+    item?.focus({preventScroll:true})
+    item?.scrollIntoView({block:'start'})
+  },[focus])
+  const keep = (id: string) => !favorites || study.stars[id]
+  const visible = selected?.items.filter(item=>keep(item.id))
+  const visibleGroups = examPredictions.groups.map(group=>({...group,items:group.items.filter(item=>keep(item.id))}))
+  return <>
+    <Header eyebrow="期末整卷复习" title="往年题与预测" description="按年份练往年题。参考答案为原创示范，题意按现有材料整理。"/>
+    <nav className="past-tabs" aria-label="试题年份">
+      {pastExams.map(exam=><a key={exam.year} href={url('/past-exams/' + exam.year)} aria-current={year===exam.year?'page':undefined}>{exam.title}</a>)}
+      <a href={url('/past-exams/' + examPredictions.year)} aria-current={year===examPredictions.year?'page':undefined}>2026 猜题</a>
+    </nav>
+    {selected ? <div className="past-source"><strong>{selected.title}</strong><p>{selected.source}</p><p>{selected.format}</p></div> :
+      <div className="past-source"><strong>2026 年猜题依据</strong><ul>{examPredictions.rules.map(rule=><li key={rule}>{rule}</li>)}</ul></div>}
+    <label className="check"><input type="checkbox" checked={favorites} onChange={event=>setFavorites(event.target.checked)}/>只看收藏</label>
+    {selected ? <div className="question-list">{visible?.map(item=>{
+      const label = item.number + (item.points ? ' · ' + item.points + ' 分' : '')
+      return 'note' in item
+        ? <article key={item.id} id={'exam-' + item.id} className="past-question" tabIndex={-1}>
+            <div className="card-meta">{label} · 题面缺失</div><h2>{item.title}</h2><p>{item.prompt}</p><p className="muted">{item.note}</p>
+          </article>
+        : <WrittenReview key={item.id} {...item} label={label} study={study} save={save}/>
+    })}</div> : visibleGroups.filter(group=>group.items.length).map(group=><Section key={group.label} title={group.label}>
+      <p className="muted">{group.description}</p>
+      <div className="question-list">{group.items.map(item=><WrittenReview key={item.id} {...item} label="2026 · 模拟预测"
+        study={study} save={save} evidence={<div className="prediction-evidence">
+          <p><strong>推断依据</strong> {item.basis}</p>
+          <div className="chips">{item.references.map(id=>{
+            const past = pastExamItems[id]
+            return <Link key={id} className="chip" to={'/past-exams/' + past.year + '?q=' + id}>{past.year} · {past.number}</Link>
+          })}</div>
+        </div>}/>
+      )}</div>
+    </Section>)}
+    {(selected ? !visible?.length : !visibleGroups.some(group=>group.items.length)) && <p className="empty">当前没有收藏的题目。</p>}
   </>
 }
 
@@ -327,6 +393,8 @@ function Sources() {
 }
 type SearchResult = { to:string; title:string; meta:string; terms:string[] }
 const searchIndex: SearchResult[] = [
+  {to:'/past-exams',title:'往年题与预测',meta:'期末整卷复习',terms:['真题','2015','2023','参考答案','十五讲','历年试题']},
+  {to:'/past-exams/2026',title:'2026 猜题',meta:'模拟预测',terms:['大纲','AI 语料','单本文献精读','理论对话']},
   {to:'/map',title:'全课程知识图谱',meta:'全学期复习提纲',terms:['总体性','章节概括','基本观点','分论点','跨章节串讲']},
   ...chapters.map(ch=>({to:chapterUrl(ch.id),title:ch.title,meta:'章节 · '+ch.author,terms:[ch.school,ch.works,ch.problem,ch.bio,ch.background,ch.summary,ch.framework,ch.logic,ch.critique,course?.notes[ch.id]?.focus ?? '',course?.notes[ch.id]?.reflection ?? '']})),
   ...concepts.map(c=>({to:conceptUrl(c.id),title:c.name,meta:'概念 · '+c.en,terms:[c.definition,c.plain,c.example,c.keywords,c.distinction ?? '',chapterName(c.chapter)]})),
@@ -375,6 +443,13 @@ function App() {
     case 'concept': page=concept && <ConceptPage concept={concept} {...props}/>;break
     case 'compare': page=<Compare selected={id}/>;break
     case 'exam': page=<Exam {...props}/>;break
+    case 'past-exams': {
+      const year = id ?? pastExams.at(-1)!.year
+      if (pastExams.some(exam=>exam.year===year) || year===examPredictions.year) {
+        page=<PastExams key={year} year={year} focus={new URLSearchParams(params).get('q') ?? undefined} {...props}/>
+      }
+      break
+    }
     case 'cards': page=<Cards key={path} initial={id} {...props}/>;break
     case 'search': page=<Search query={new URLSearchParams(params).get('q') ?? ''}/>;break
     case 'sources': page=<Sources/>;break

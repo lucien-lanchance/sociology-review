@@ -11,6 +11,8 @@ const edges = read('content/graph/relations.json')
 const comparisons = read('content/comparisons/comparisons.json')
 const exercises = read('content/questions/exercises.json')
 const { threads, outlines, paths } = read('content/graph/course-map.json')
+const pastExams = read('content/questions/past-exams.json')
+const predictions = read('content/questions/exam-predictions.json')
 const chapterIds = new Set(chapters.map(item => item.id))
 const conceptIds = new Set(concepts.map(item => item.id))
 const unique = (items, field) => assert.equal(new Set(items.map(item => item[field])).size, items.length, 'Duplicate ' + field)
@@ -47,5 +49,20 @@ for (const path of paths) {
     assert(step.point && Boolean(step.via) === (index > 0))
   })
 }
+unique(pastExams, 'year')
+const pastItems = pastExams.flatMap(exam=>exam.items)
+const predictionItems = predictions.groups.flatMap(group=>group.items)
+unique([...exercises, ...pastItems, ...predictionItems], 'id')
+const hasAnswer = item => item.answer?.length && item.answer.every(paragraph=>paragraph.trim()) &&
+  item.logic && item.concepts.length && item.concepts.every(id=>conceptIds.has(id))
+for (const item of pastItems) {
+  assert(item.title && item.prompt && item.number)
+  assert(item.note ? !item.answer : hasAnswer(item), item.id)
+}
+for (const item of predictionItems) {
+  assert(item.title && item.prompt && item.basis && hasAnswer(item), item.id)
+  assert(item.references.length && item.references.every(id=>pastItems.some(past=>past.id===id)), item.id)
+}
 console.log(`Validated ${chapters.length} chapters, ${concepts.length} concepts, ${edges.length} relations, ${comparisons.length} comparisons, ${exercises.length} authored exercises.`)
 console.log(`Course map covers ${threads.length} threads, ${Object.keys(outlines).length} outlines and ${paths.length} cross-chapter reading paths.`)
+console.log(`Past exams include ${pastItems.filter(hasAnswer).length} model answers, ${pastItems.filter(item=>item.note).length} missing prompts and ${predictionItems.length} predictions.`)
